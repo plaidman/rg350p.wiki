@@ -44,23 +44,28 @@ every boot =(
 
 # software
 
-|name|version|filename|notes|
-|:---|:------|:-------|:----|
-|[OpenDingux](http://od.abstraction.se/opendingux/latest/)|2021-08-26|||
-|[SimpleMenu](https://github.com/fgl82/simplemenu)|10.0|||
-|[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer)|2021-08-23||use both official and poligraf|
-|[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|fix-05|||
-|[PCSX4All](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5|||
-|[PocketSNES](https://github.com/m45t3r/PocketSNES/releases/latest)|2020-10-24|||
-|[ReGBA](https://github.com/jdgleaver/ReGBA/releases/latest)|1.9.1|||
-|[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|0.1.2|||
-|[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|2021-09-02|||
-|[VbEmu](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbemu_gcw0.opk)|2021-08-21|||
-|[xMAME](http://www.slaanesh.net/)|??|||
-|[Commander](https://github.com/od-contrib/commander/releases/latest)|2021-04-02|||
-|[PyBackup](https://github.com/eduardofilo/RG350_py_backup/releases/latest)|1.4.4|||
-|[Mario 64 Port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)|2021-09-01|||
-|Streets of Rage Remake|??|||
-|OpenBOR|??|||
-|[EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)|2021-08-21|||
-|||||
+|name|version|notes|
+|:---|:------|:----|
+|[OpenDingux](http://od.abstraction.se/opendingux/latest/)|2021-08-26||
+|[SimpleMenu](https://github.com/fgl82/simplemenu)|10.0||
+|[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer)|2021-08-23|use both official and poligraf|
+|[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|fix-05||
+|[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5||
+|[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)|2021-09-04||
+|[PocketSNES](https://github.com/m45t3r/PocketSNES/releases/latest)|2020-10-24||
+|[ReGBA](https://github.com/jdgleaver/ReGBA/releases/latest)|1.9.1||
+|[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|0.1.2||
+|[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|2021-09-02||
+|[VbEmu](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbemu_gcw0.opk)|2021-08-21||
+|[Commander](https://github.com/od-contrib/commander/releases/latest)|2021-04-02||
+|[PyBackup](https://github.com/eduardofilo/RG350_py_backup/releases/latest)|1.4.4||
+|[Mario 64 Port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)|2021-09-01||
+|[Streets of Rage Remake](https://drive.google.com/open?id=1cKkZOzmYBQoocJadpLo2i8eDItSNAwCU)|5.1||
+|OpenBOR|??||
+|[EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)|2021-08-21||
+|[Comic Book Theme 240p](https://github.com/retrogamecorps/ComicBook320x240)|2021-09-04||
+|[Comic Book Theme 480p](https://github.com/retrogamecorps/ComicBook)|2021-08-30||
+|[SimUI Theme](https://github.com/dkodr/SimUI)|1.1||
+|[Unified Theme](https://github.com/CatofEternalSadness/Unified-Theme)|1.3.1||
+|[Megapixels Theme](https://github.com/jctots/sm-theme-megapixels)|v3||
+||||
