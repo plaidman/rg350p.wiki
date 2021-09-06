@@ -17,17 +17,18 @@
 1) populate `roms` and `bios` folders
 1) populate `apps` folder
     - opendingux beta
-    - # simplemenu
-    - # retroarch installer
-    - # emulators
-    - # native games
+    - // simplemenu
+    - // retroarch installer
+    - // emulators
+    - // native games
 
 ## startup the device
-1) install opendingux beta
-    - it'll take a long time first boot
+1) run the `OS Update` app
+    - it'll automatically reboot
+    - first reboot may take a long time
 1) toggle ethernet type
-    - set to RNDIS then back to ECM
-1) delete non-beta apps
+    - set to `RNDIS` then back to `ECM`
+1) delete non-beta apps through ssh
     - everything from /media/data/apps except
         - `ffplay-gcw0.opk`
         - `performance.opk`
