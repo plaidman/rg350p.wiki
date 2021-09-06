@@ -15,6 +15,8 @@
     - `roms`
 1) populate apps folder
     - opendingux beta
-    - sm64 port
-    - Streets of Rage Remake
+    - simplemenu
+    - retroarch installer
+    - games
+    - emulators
 1) populate `roms` and `bios` folders
