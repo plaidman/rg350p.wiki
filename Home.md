@@ -1,4 +1,4 @@
-## guides
+# guides
 - [adam readme](https://github.com/eduardofilo/RG350_adam_image/blob/master/README.md)
 - [rgc 350 starter guide, for themes](https://retrogamecorps.com/2021/08/20/rg350-rg280-series-starter-guide/)
 - [rgc simplemenu guide, for themes](https://retrogamecorps.com/2020/08/19/guide-simplemenu-on-the-rg350/#Configure)
@@ -6,20 +6,20 @@
 
 ---
 
-## tweaks
+# tweaks
 
-### mac ._ files
+## mac ._ files
 `find -iname '._*' -delete` (needs verification)
 
-### missing WSwan and NGPocket games
+## missing WSwan and NGPocket games
 add .zip to list of extensions
 
-### extra sections for WSColor and NGPColor
+## extra sections for WSColor and NGPColor
 
-### combine all section groups into one .ini file
+## combine all section groups into one .ini file
 
 ---
 
-## FAQ
+# FAQ
 
-### ssh/sftp doesn't connect
+## ssh/sftp doesn't connect
