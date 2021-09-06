@@ -28,3 +28,16 @@ add .zip to list of extensions
 # FAQ
 
 ## ssh/sftp doesn't connect
+
+---
+
+# software
+
+|name|version|filename|notes|
+|:---|:------|--------|-----|
+
+---
+
+# questions
+
+- openBOR on [this page](https://github.com/retrogamehandheld/OpenDingux/) says it needs the pak files in `/usr/local/share/ OpenBOR/Paks/`. does it work on `//EXT/OpenBOR/Paks`? if so, why?
