@@ -12,8 +12,11 @@
 `find -iname '._*' -delete` (needs verification)
 
 ### missing WSwan and NGPocket games
+add .zip to list of extensions
 
 ### extra sections for WSColor and NGPColor
+
+### combine all section groups into one .ini file
 
 ---
 
