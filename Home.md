@@ -40,7 +40,7 @@
 |:---|:------|:----|
 |[RG3350/p Base Image](https://github.com/retrogamehandheld/RG-350/wiki/Firmware-and-Software-Updates)|23-Oct-2019||
 |[RG3350m Base Image](https://github.com/retrogamehandheld/rg350m/wiki/Firmware-and-software-updates)|||
-|[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|2021-Sep-04||
+|[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|04-Sep-2021||
 |[SimpleMenu](https://github.com/fgl82/simplemenu)|||
 |[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer)||use both official and poligraf|
 |[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|||
@@ -53,7 +53,7 @@
 |[VbEmu](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbemu_gcw0.opk)|||
 |[Commander](https://github.com/od-contrib/commander)|||
 |[PyBackup](https://github.com/eduardofilo/RG350_py_backup)|||
-|[Mario 64 Port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)|2021-Sep-01||
+|[Mario 64 Port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)|01-Sep-2021||
 |[Streets of Rage Remake](https://drive.google.com/open?id=1cKkZOzmYBQoocJadpLo2i8eDItSNAwCU)|v5.1||
 |OpenBOR|||
 |[EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)|||
