@@ -13,10 +13,10 @@
     - `bios`
     - `backups`
     - `roms`
-1) populate apps folder
+1) populate `roms` and `bios` folders
+1) populate `apps` folder
     - opendingux beta
     - simplemenu
     - retroarch installer
     - games
     - emulators
-1) populate `roms` and `bios` folders
