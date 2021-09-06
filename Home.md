@@ -46,7 +46,8 @@ every boot =(
 
 |name|version|notes|
 |:---|:------|:----|
-|[OpenDingux](http://od.abstraction.se/opendingux/latest/)|2021-08-26||
+|RG3350 Base Image|||
+|[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|2021-08-26||
 |[SimpleMenu](https://github.com/fgl82/simplemenu)|10.0||
 |[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer)|2021-08-23|use both official and poligraf|
 |[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|fix-05||
