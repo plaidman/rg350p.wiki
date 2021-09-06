@@ -3,6 +3,8 @@
 - [rgc 350 starter guide, for themes](https://retrogamecorps.com/2021/08/20/rg350-rg280-series-starter-guide/)
 - [rgc simplemenu guide, for themes](https://retrogamecorps.com/2020/08/19/guide-simplemenu-on-the-rg350/#Configure)
 - [Mario 64 Port, for key remap](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)
+- [adam hotkey reference](https://github.com/eduardofilo/RG350_adam_image/files/7109363/Adam.Image.Cheatsheet.v1.1a.pdf)
+    - TODO upload this to the repo and link directly
 
 ---
 
