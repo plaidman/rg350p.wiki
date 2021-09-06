@@ -68,4 +68,5 @@ every boot =(
 |[SimUI Theme](https://github.com/dkodr/SimUI)|1.1||
 |[Unified Theme](https://github.com/CatofEternalSadness/Unified-Theme)|1.3.1||
 |[Megapixels Theme](https://github.com/jctots/sm-theme-megapixels)|v3||
+|[RGQuake](https://github.com/goldmojo/rgquake/releases)|v0.1.1||
 ||||
