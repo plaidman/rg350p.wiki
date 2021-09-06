@@ -53,7 +53,7 @@
 |[VbEmu](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbemu_gcw0.opk)|||
 |[Commander](https://github.com/od-contrib/commander)|||
 |[PyBackup](https://github.com/eduardofilo/RG350_py_backup)|||
-|[Mario 64 Port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)|2021-09-01||
+|[Mario 64 Port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)|2021-Sep-01||
 |[Streets of Rage Remake](https://drive.google.com/open?id=1cKkZOzmYBQoocJadpLo2i8eDItSNAwCU)|v5.1||
 |OpenBOR|||
 |[EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)|||
