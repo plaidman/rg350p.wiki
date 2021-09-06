@@ -17,10 +17,10 @@
 1) populate `roms` and `bios` folders
 1) populate `apps` folder
     - opendingux beta
-    - simplemenu
-    - retroarch installer
-    - games
-    - emulators
+    - # simplemenu
+    - # retroarch installer
+    - # emulators
+    - # native games
 
 ## startup the device
 1) install opendingux beta
