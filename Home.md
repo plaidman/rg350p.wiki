@@ -38,8 +38,8 @@
 
 |name|version|notes|
 |:---|:------|:----|
-|RG3350/p Base Image|||
-|RG3350m Base Image|||
+|[RG3350/p Base Image](https://github.com/retrogamehandheld/RG-350/wiki/Firmware-and-Software-Updates)|23-Oct-2019||
+|[RG3350m Base Image](https://github.com/retrogamehandheld/rg350m/wiki/Firmware-and-software-updates)|||
 |[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|2021-09-04||
 |[SimpleMenu](https://github.com/fgl82/simplemenu)|||
 |[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer)||use both official and poligraf|
