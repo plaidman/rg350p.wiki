@@ -22,6 +22,21 @@
     - games
     - emulators
 
+## startup the device
+1) install opendingux beta
+    - it'll take a long time first boot
+1) toggle ethernet type
+    - set to RNDIS then back to ECM
+1) delete non-beta apps
+    - everything from /media/data/apps except
+        - ffplay-gcw0.opk
+        - performance.opk
+        - gmu.opk
+    - /media/data/local/share/xmame
+
+- does ffplay get deleted with ffplay-sub
+
+
 ## simplemenu
 
 ## retroarch
