@@ -14,28 +14,21 @@
     - `backups`
     - `roms`
     - `cheats`
-1) populate `roms` and `bios` folders
-1) populate `apps` folder
+1) populate `roms`, `bios`, `cheats` folders
+1) add opendingux beta .opk file to `apps`
     - opendingux beta
-    - // simplemenu
-    - // retroarch installer
-    - // emulators
-    - // native games
 
 ## startup the device
 1) run the `OS Update` app
     - it'll automatically reboot
     - first reboot may take a long time
-1) toggle ethernet type
-    - set to `RNDIS` then back to `ECM`
-1) delete non-beta apps through ssh
-    - everything from /media/data/apps except
-        - `ffplay-gcw0.opk`
-        - `gmu.opk`
+1) delete non-beta apps through ssh/sftp
+    - everything from `/media/data/apps/`
     - delete `/media/data/local/share/xmame`
-    - clean up `~/.gmenu2x/sections`
-
-- does ffplay get deleted with ffplay-sub? try moving that opk file to ~ and see what else gets deleted
+    - clean up `/media/data/local/home/.gmenu2x/sections/`
+    - clean up hidden `.*` config folders in `/media/data/local/home`
+1) add apps into `/media/sdcard/apps`
+1) reboot device
 
 ## simplemenu
 
