@@ -36,7 +36,7 @@
 |:---|:------|:----|
 |[RG3350/p Base Image](https://github.com/retrogamehandheld/RG-350/wiki/Firmware-and-Software-Updates)|23-Oct-2019||
 |[RG3350m Base Image](https://github.com/retrogamehandheld/rg350m/wiki/Firmware-and-software-updates)||use this with the 480p screen|
-|[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|04-Sep-2021||
+|[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|04-Sep-2021|gcw0-update|
 |[SimpleMenu](https://github.com/fgl82/simplemenu/releases/latest)|||
 |[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer/releases/latest)||use both official and poligraf|
 |[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|11-Aug-2021|fba-multi.opk|
