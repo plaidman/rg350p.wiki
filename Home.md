@@ -28,12 +28,6 @@
 - In the `usb mode` app choose RNDIS, then switch it back to ECM.
 - You must connect through a USB C-to-A cable, not directly to the computer through USB C-to-C.
 
-## why am I not using adam
-- adam is opinionated about roms folder names, setting them on every boot
-- adam is opinionated about simplemenu config
-- if I'm going to reconfigure everything anyway, I might as well start from scratch
-- doing it myself will teach me a lot more about opendingux than a prebuilt image
-
 ---
 
 # software
