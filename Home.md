@@ -40,12 +40,12 @@
 |[SimpleMenu](https://github.com/fgl82/simplemenu/releases/latest)|||
 |[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer/releases/latest)||use both official and poligraf|
 |[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|||
-|[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|||
-|[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)|||
+|[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5||
+|[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)|04-Sep-2021||
 |[PocketSNES](https://github.com/m45t3r/PocketSNES/releases/latest)|||
 |[ReGBA](https://github.com/jdgleaver/ReGBA/releases/latest)|||
-|[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|||
-|[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|||
+|[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|0.1.2||
+|[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|02-Sep-2021||
 |[VbEmu](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbemu_gcw0.opk)|||
 |[Mario 64 Port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)|01-Sep-2021||
 |[Streets of Rage Remake](https://drive.google.com/open?id=1cKkZOzmYBQoocJadpLo2i8eDItSNAwCU)|5.1||
