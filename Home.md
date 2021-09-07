@@ -39,11 +39,11 @@
 |[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|04-Sep-2021||
 |[SimpleMenu](https://github.com/fgl82/simplemenu/releases/latest)|||
 |[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer/releases/latest)||use both official and poligraf|
-|[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|||
-|[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5||
-|[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)|04-Sep-2021||
-|[PocketSNES](https://github.com/m45t3r/PocketSNES/releases/latest)|||
-|[ReGBA](https://github.com/jdgleaver/ReGBA/releases/latest)|||
+|[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|11-Aug-2021|`ui only` or `multi`?|
+|[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5|pcsx4all_rg350_odbeta.opk|
+|[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)|04-Sep-2021|pcsx4all_gcw0.opk|
+|[PocketSNES](https://github.com/m45t3r/PocketSNES/releases/latest)|24-Oct-2020||
+|[ReGBA](https://github.com/jdgleaver/ReGBA/releases/latest)|1.9.1||
 |[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|0.1.2||
 |[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|02-Sep-2021||
 |[VbEmu](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbemu_gcw0.opk)|||
