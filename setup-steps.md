@@ -31,7 +31,6 @@
 1) delete non-beta apps through ssh
     - everything from /media/data/apps except
         - `ffplay-gcw0.opk`
-        - `performance.opk`
         - `gmu.opk`
     - delete `/media/data/local/share/xmame`
     - clean up `~/.gmenu2x/sections`
