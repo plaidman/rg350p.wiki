@@ -10,7 +10,8 @@
 # tweaks
 
 ## delete mac ._ files via ssh
-`find -iname '._*' -delete` (needs verification)
+- `find -type f -name '._*'` to verify files to delete
+- `find -type f -name '._*' -print0 | xargs -0 rm -rf` to execute the delete
 
 ## prboom config
 - turn off 'look on parent folders for iwads'
@@ -28,9 +29,10 @@
 - You must connect through a USB C-to-A cable, not directly to the computer through USB C-to-C.
 
 ## why am I not using adam
-- opinionated about roms folder names, setting them on every boot
-- opinionated about simplemenu config
+- adam is opinionated about roms folder names, setting them on every boot
+- adam is opinionated about simplemenu config
 - if I'm going to reconfigure everything anyway, I might as well start from scratch
+- doing it myself will teach me a lot more about opendingux than a prebuilt image
 
 ---
 
