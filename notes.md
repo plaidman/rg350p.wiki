@@ -10,8 +10,9 @@
 
 ## what's the difference between blabla vs jdg versions of PCSX4All
 - jdgleaver seems to be speedier (soul reaver) and have more options for scaling
-    - scaling options needs confirmation when I get my 480 screen
+    - scaling options needs testing and confirmation when I get my 480 screen
 - blabla might have better compatibility but I haven't experienced it with my tests
+    - blabla is more active currently so may add more improvements
 
 ## does the OD beta auto-expand the ext4 partition?
 - no, that must be done manually
