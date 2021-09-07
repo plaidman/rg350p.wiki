@@ -16,12 +16,12 @@
     - `cheats`
 1) populate `roms`, `bios`, `cheats` folders
 1) add opendingux beta .opk file to `apps`
-    - opendingux beta
 
 ## startup the device
 1) run the `OS Update` app
     - it'll automatically reboot
     - first reboot may take a long time
+1) toggle usb mode to Ethernet -> ECM
 1) delete non-beta apps through ssh/sftp
     - everything from `/media/data/apps/`
     - delete `/media/data/local/share/xmame`
