@@ -46,7 +46,7 @@
 |[ReGBA](https://github.com/jdgleaver/ReGBA/releases/latest)|1.9.1||
 |[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|0.1.2||
 |[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|02-Sep-2021||
-|[VbEmu](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbemu_gcw0.opk)|||
+|[VbEmu](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbemu_gcw0.opk)|21-Aug-2021||
 |[Mario 64 Port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)|01-Sep-2021||
 |[Streets of Rage Remake](https://drive.google.com/open?id=1cKkZOzmYBQoocJadpLo2i8eDItSNAwCU)|5.1||
 |[RGQuake](https://github.com/goldmojo/rgquake/releases/latest)|||
