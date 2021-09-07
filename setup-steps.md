@@ -13,7 +13,7 @@
     - `bios`
     - `backups`
     - `roms`
-    - TODO others?
+    - `cheats`
 1) populate `roms` and `bios` folders
 1) populate `apps` folder
     - opendingux beta
