@@ -6,7 +6,7 @@
 - core settings
     - hle emulated bios: off
     - skip bios logos: off
-    - set bios file: to sd card
+    - set bios file: to external bios file
     - menu toggle combo: none (power will still work)
 - optional settings
     - dithering: on (looks better but may cause slowdown)
@@ -28,14 +28,18 @@
 ## pocket snes
 - TODO
 
+## streets of rage remake
+- TODO key combination for opendingux mouse mode
+
 ## openXcom
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
 - TFTD files go in `/media/data/local/home/.openxcom/TFTD`
-- symlink to external game files
+- TODO symlink to external game files
 - switch between them in the mods menu
     - currently TFTD has problems with an invalid image format
 
 ## easyrpg
+- load `RPG_RT.exe` in game folders
 - symlink to external rtp files
     - `ln -s /media/sdcard/bios/rtp/2000 ~/.easyrpg/rtp2k`
     - `ln -s /media/sdcard/bios/rtp/2003 ~/.easyrpg/rtp2k3`
