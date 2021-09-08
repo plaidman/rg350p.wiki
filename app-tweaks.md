@@ -1,4 +1,6 @@
-# pcsx 4 all
+# standalone emulators and apps
+
+## pcsx 4 all
 - gpu settings
     - (hw) keep aspect: off
 - core settings
@@ -10,7 +12,7 @@
     - dithering: on (looks better but may cause slowdown)
     - frameskip: on (for games that don't run well)
 
-# regba
+## regba
 - display settings
     - image scaling: hardware
     - color correction: on
@@ -21,13 +23,15 @@
 - hotkeys
     - fast forward while held: R2
 
-# easyrpg
+## pocket snes
 
-# openXcom
+## openXcom
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
 - TFTD files go in `/media/data/local/home/.openxcom/TFTD`
 - switch between them in the mods menu
     - currently TFTD has problems with an invalid image format
+
+## easyrpg
 
 # retroarch
 
