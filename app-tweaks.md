@@ -22,6 +22,7 @@
     - l-analog in-game binding: gba d-pad
 - hotkeys
     - fast forward while held: R2
+- symlink to gba bios file?
 
 ## pocket snes
 
