@@ -8,7 +8,6 @@ bios: TODO
 
 # openXcom
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
-- TFTD files go in `/media/data/local/home/.openxcom/TFTD`
 - I haven't been able to get TFTD to work
     - .desktop file tweaks may be necessary
 
