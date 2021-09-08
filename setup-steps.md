@@ -1,13 +1,20 @@
+## tools needed
+- [partition magic (win)](https://www.paragon-software.com/free/pm-express/)
+- [fat32format (win)](http://ridgecrop.co.uk/index.htm?guiformat.htm)
+- [usb image tool (win)](https://www.alexpage.de/usb-image-tool/)
+- [ApplePi-Baker (mac)](https://www.tweaking4all.com/hardware/raspberry-pi/applepi-baker-v2/)
+- any images or opk files from the [software list](https://github.com/plaidman/rg350p/wiki)
+
 ## primary SD card
 1) install the base image
-    - [350m](https://github.com/retrogamehandheld/rg350m/wiki/Firmware-and-software-updates)
-    - [350/p](https://github.com/retrogamehandheld/RG-350/wiki/Firmware-and-Software-Updates)
+    - use `applePi baker` or `usb image tool`
 1) expand ext4 partition
-    - TODO link here
+    - use `applePi baker` or `partition magic`
 
 ## secondary SD card
 1) format fat32 without a label
-    - [fat32format](http://ridgecrop.co.uk/index.htm?guiformat.htm)
+    - use `fat32format` (windows only)
+    - I haven't been able to figure out a mac solution
 1) root folders
     - `apps`
     - `bios`
