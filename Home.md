@@ -7,17 +7,6 @@
 
 ---
 
-# tweaks
-
-## prboom config
-- turn off 'look in parent folders for iwads'
-- configure controls for analog
-
-## tyrquake config
-- configure controls for analog
-
----
-
 # FAQ
 
 ## ssh/sftp doesn't connect
