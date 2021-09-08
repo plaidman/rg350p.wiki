@@ -20,7 +20,6 @@
 |[Streets of Rage Remake](https://drive.google.com/open?id=1cKkZOzmYBQoocJadpLo2i8eDItSNAwCU)|5.1||
 |[Heboris (tetris)](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/heboris_gcw0.opk)||test this on the 480 screen|
 |game engines|-----|-----|
-|[RGQuake](https://github.com/goldmojo/rgquake/releases/latest)|||
 |[EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)||does this have an RA core?|
 |[OpenXCom](https://github.com/uncletrunks/OXCE-od/releases/latest)|||
 |native apps|-----|-----|
