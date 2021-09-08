@@ -60,7 +60,6 @@
 |[Unified Theme](https://github.com/CatofEternalSadness/Unified-Theme)|||
 |[Megapixels Theme](https://github.com/jctots/sm-theme-megapixels)|||
 |[OpenXCom](https://github.com/uncletrunks/OXCE-od/releases/latest)|||
-|[VBA-Next](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/vbanext_gcw0.opk)|21-Aug-2021||
 |[Sonic Robo Blast 2](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/srb2_gcw0.opk)|21-Aug-2021||
-|[Heboris (tetris)](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/heboris_gcw0.opk)|21-Aug-2021||
+|[Heboris (tetris)](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/heboris_gcw0.opk)||test this on the 480 screen|
 ||||
