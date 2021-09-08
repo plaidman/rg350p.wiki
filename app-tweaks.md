@@ -10,21 +10,23 @@
     - menu toggle combo: none (power will still work)
 - optional settings
     - dithering: on (looks better but may cause slowdown)
-    - frameskip: on (for games that don't run well)
+    - frameskip: Auto or 0 (for games that don't run well)
 
 ## regba
 - display settings
     - image scaling: hardware
     - color correction: on
     - interframe blending: on (lcd ghosting)
-    - frame skipping: 0
+    - frame skipping: Auto or 0
 - input settings
     - l-analog in-game binding: gba d-pad
 - hotkeys
     - fast forward while held: R2
 - symlink to gba bios file?
+    - `~/.gpsp/gba_bios.bin`
 
 ## pocket snes
+- TODO
 
 ## openXcom
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
@@ -33,6 +35,7 @@
     - currently TFTD has problems with an invalid image format
 
 ## easyrpg
+- TODO
 
 # retroarch
 
