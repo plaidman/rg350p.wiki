@@ -35,7 +35,10 @@
     - currently TFTD has problems with an invalid image format
 
 ## easyrpg
-- TODO
+- RTP files go in external `/bios/rtp/2000` and `/bios/rtp/2003`
+- symlink to home directory
+    - `ln -s /media/sdcard/bios/rtp/2000 ~/.easyrpg/rtp2k`
+    - `ln -s /media/sdcard/bios/rtp/2003 ~/.easyrpg/rtp2k3`
 
 # retroarch
 
