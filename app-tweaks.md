@@ -4,11 +4,11 @@ bios: TODO
 # regba
 bios: TODO
 
-# rgquake
-
 # easyrpg
 
 # openXcom
+- UFO files go in `/media/data/local/home/.openxcom/UFO`
+- TFTD files go in `/media/data/local/home/.openxcom/TFTD`
 
 # retroarch
 
