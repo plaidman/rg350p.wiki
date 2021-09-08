@@ -22,8 +22,8 @@
     - l-analog in-game binding: gba d-pad
 - hotkeys
     - fast forward while held: R2
-- symlink to gba bios file?
-    - `~/.gpsp/gba_bios.bin`
+- symlink to gba bios file
+    - `ln -s /media/sdcard/bios/gba_bios.bin ~/.gpsp/gba_bios.bin`
 
 ## pocket snes
 - TODO
