@@ -1,5 +1,5 @@
 ## tools needed
-- [partition magic (win)](https://www.paragon-software.com/free/pm-express/)
+- [partition manager (win)](https://www.paragon-software.com/free/pm-express/)
 - [fat32format (win)](http://ridgecrop.co.uk/index.htm?guiformat.htm)
 - [usb image tool (win)](https://www.alexpage.de/usb-image-tool/)
 - [ApplePi-Baker (mac)](https://www.tweaking4all.com/hardware/raspberry-pi/applepi-baker-v2/)
