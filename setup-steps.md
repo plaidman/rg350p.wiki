@@ -3,7 +3,7 @@
 - [fat32format (win)](http://ridgecrop.co.uk/index.htm?guiformat.htm)
 - [usb image tool (win)](https://www.alexpage.de/usb-image-tool/)
 - [ApplePi-Baker (mac)](https://www.tweaking4all.com/hardware/raspberry-pi/applepi-baker-v2/)
-- any images or opk files from the [software list](https://github.com/plaidman/rg350p/wiki)
+- any images or opk files from the [software list](https://github.com/plaidman/rg350p/wiki#software)
 
 ## primary SD card
 1) install the base image
