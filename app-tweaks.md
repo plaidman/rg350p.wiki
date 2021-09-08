@@ -1,8 +1,25 @@
 # pcsx 4 all
-bios: TODO
+- gpu settings
+    - (hw) keep aspect: off
+- core settings
+    - hle emulated bios: off
+    - skip bios logos: off
+    - set bios file: to sd card
+    - menu toggle combo: none (power will still work)
+- optional settings
+    - dithering: on (looks better but may cause slowdown)
+    - frameskip: on (for games that don't run well)
 
 # regba
-bios: TODO
+- display settings
+    - image scaling: hardware
+    - color correction: on
+    - interframe blending: on (lcd ghosting)
+    - frame skipping: 0
+- input settings
+    - l-analog in-game binding: gba d-pad
+- hotkeys
+    - fast forward while held: R2
 
 # easyrpg
 
