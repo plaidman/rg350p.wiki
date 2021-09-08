@@ -22,7 +22,7 @@
     - l-analog in-game binding: gba d-pad
 - hotkeys
     - fast forward while held: R2
-- symlink to gba bios file
+- symlink to external bios file
     - `ln -s /media/sdcard/bios/gba_bios.bin ~/.gpsp/gba_bios.bin`
 
 ## pocket snes
@@ -31,13 +31,12 @@
 ## openXcom
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
 - TFTD files go in `/media/data/local/home/.openxcom/TFTD`
-- symlink to home directory
+- symlink to external game files
 - switch between them in the mods menu
     - currently TFTD has problems with an invalid image format
 
 ## easyrpg
-- RTP files go in external `/bios/rtp/2000` and `/bios/rtp/2003`
-- symlink to home directory
+- symlink to external rtp files
     - `ln -s /media/sdcard/bios/rtp/2000 ~/.easyrpg/rtp2k`
     - `ln -s /media/sdcard/bios/rtp/2003 ~/.easyrpg/rtp2k3`
 
