@@ -12,19 +12,11 @@
     - use `applePi baker` or `partition magic`
 
 ## secondary SD card
-1) format fat32 without a label*
-    - win: `fat32format` will format without a label
-    - mac: `disk utility` will force you to set a label
-        - you can use a windows computer "view properties" to remove the label
-    - \* MAC NOTE: these instructions assume no label but you can make it work with a label
-        - anywhere `/media/sdcard` is referenced, substitute `sdcard` with your card label
-        - edit pybackup app config (see app tweaks page)
-    - TODO verify sdcard is mounted as the label name, external apps still work
+1) format fat32 without a label
+    - use `disk utility` or `fat32format`
+    - see notes section for details about labeled sd card
 1) root folders
-    - `apps`
-    - `bios`
-    - `backups`
-    - `roms`
+    - `apps`, `bios`, `backups`, `roms`
 1) populate `roms` and `bios` folders
 1) add opendingux beta .opk file to `apps`
 
