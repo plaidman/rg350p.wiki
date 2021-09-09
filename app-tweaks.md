@@ -32,6 +32,9 @@
     - vsync: yes
     - shadows: rounded (if you get crashes)
 
+## pocketsnes
+- video scaling: hardware
+
 # retroarch
 
 ## folder settings
