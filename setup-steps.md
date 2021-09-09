@@ -18,6 +18,7 @@
         - you can use a windows computer "view properties" to remove the label
     - MAC NOTE: these instructions assume no label but you can make it work with a label
         - anywhere `/media/sdcard` is referenced, substitute `sdcard` with your card label
+        - edit pybackup app config (see app tweaks page)
     - TODO verify sdcard is mounted as the label name, external apps still work
 1) root folders
     - `apps`
