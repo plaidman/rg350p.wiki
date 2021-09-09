@@ -19,7 +19,7 @@
 - TFTD files go in `/media/data/local/home/.openxcom/TFTD`
 - TODO symlink to external game files
 - switch between them in the mods menu
-    - currently TFTD has problems with an invalid image format
+    - [currently TFTD has problems with an invalid image format](https://github.com/OpenDingux/buildroot/issues/66)
 
 ## easyrpg
 - load `RPG_RT.exe` in game folders
@@ -31,9 +31,6 @@
 - video options
     - vsync: yes
     - shadows: rounded (if you get crashes)
-
-## pocketsnes
-- video scaling: hardware
 
 # retroarch
 
