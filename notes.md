@@ -1,7 +1,7 @@
 ## why do I need to use an unlabeled SD card
 Adam image comes preconfigured with the assumption that the SD card will be mounted at `/media/sdcard`. This will only be true if the sd card has no label. Otherwise it will be mounted at `/media/<LABEL>`. Then simplemenu won't be able to find roms, pybackup won't work, etc. You *can* run od beta without an unlabeled SD card by following these rules while following my setup guide:
 - anywhere `/media/sdcard` is referenced, substitute `sdcard` with your card label
-- edit pybackup app config (see app tweaks page)
+- edit pybackup config (see [app tweaks](https://github.com/plaidman/rg350p/wiki/app-tweaks#standalone-emulators-and-apps) page)
 
 ## why am I not using adam
 Adam image is opinionated about a lot of things like folder names (which are a hassle with skraper) and simplemenu configs. I would end up reconfiguring a lot of things myself, so I might as well start fresh. Also by doing things myself I learn how OD beta and adam work at a deeper level.
