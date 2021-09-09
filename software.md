@@ -5,7 +5,9 @@
 |[RG3350m Base Image](https://github.com/retrogamehandheld/rg350m/wiki/Firmware-and-software-updates)||use this with the 480p screen|
 |[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|04-Sep-2021|gcw0-update|
 |[SimpleMenu](https://github.com/fgl82/simplemenu/releases/latest)|||
-|[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer/releases/latest)||use both official and poligraf|
+|[RetroArch](http://buildbot.libretro.com/nightly/dingux/mips32-odbeta/)|08-Sep-2021||
+|[Poly Unofficial Cores](https://github.com/Poligraf/opendingux_ra_cores_unofficial)|21-Jun-2021|all the .so files in beta folder|
+|[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer/releases/latest)|||
 |standalone emulators|-----|-----|
 |[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|11-Aug-2021|fba-multi.opk|
 |[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5|pcsx4all_rg350_odbeta.opk|
