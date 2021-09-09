@@ -27,6 +27,11 @@
     - `ln -s /media/sdcard/bios/rtp/2000 ~/.easyrpg/rtp2k`
     - `ln -s /media/sdcard/bios/rtp/2003 ~/.easyrpg/rtp2k3`
 
+## pocketsnes
+- video options
+    - vsync: yes
+    - shadows: rounded (if you get crashes)
+
 # retroarch
 
 ## folder settings
@@ -34,6 +39,7 @@
 - file browser: 
 - cores?:
 - cache?:
+- vsync: on
 
 ## input settings -> hotkeys
 
