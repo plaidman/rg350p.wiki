@@ -38,7 +38,7 @@
 1) add apps into `/media/sdcard/apps`
 1) reboot device
 
-## retroarch
+## install retroarch
 1) retroarch.opk -> `/media/sdcard/apps`
 1) .retroarch folder -> `/media/data/local/home`
 1) polygraf .so files -> `/media/data/local/home/.retroarch/cores`
