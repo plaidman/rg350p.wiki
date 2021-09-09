@@ -27,7 +27,7 @@
     - `ln -s /media/sdcard/bios/rtp/2000 ~/.easyrpg/rtp2k`
     - `ln -s /media/sdcard/bios/rtp/2003 ~/.easyrpg/rtp2k3`
 
-## pocketsnes
+## streets of rage remake
 - video options
     - vsync: yes
     - shadows: rounded (if you get crashes)
