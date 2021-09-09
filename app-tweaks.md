@@ -25,12 +25,6 @@
 - symlink to external bios file
     - `ln -s /media/sdcard/bios/gba_bios.bin ~/.gpsp/gba_bios.bin`
 
-## pocket snes
-- TODO
-
-## streets of rage remake
-- TODO key combination for opendingux mouse mode
-
 ## openXcom
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
 - TFTD files go in `/media/data/local/home/.openxcom/TFTD`
