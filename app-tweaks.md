@@ -12,7 +12,7 @@
     - set bios file: to external bios file
     - menu toggle combo: none (power will still work)
 - optional
-    TODO: dithering and frameskip
+    - TODO: dithering and frameskip
 ---
 </details>
 
