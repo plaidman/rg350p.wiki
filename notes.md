@@ -1,8 +1,10 @@
+## why do I need to use an unlabeled SD card
+Adam image comes preconfigured with the assumption that the SD card will be mounted at `/media/sdcard`. This will only be true if the sd card has no label. Otherwise it will be mounted at `/media/<LABEL>`. Then simplemenu won't be able to find roms, pybackup won't work, etc. You *can* run od beta without an unlabeled SD card by following these rules while following my setup guide:
+- anywhere `/media/sdcard` is referenced, substitute `sdcard` with your card label
+- edit pybackup app config (see app tweaks page)
+
 ## why am I not using adam
-- adam is opinionated about roms folder names, setting them on every boot
-- adam is opinionated about simplemenu config
-- if I'm going to reconfigure everything anyway, I might as well start from scratch
-- doing it myself will teach me a lot more about opendingux than a prebuilt image
+Adam image is opinionated about a lot of things like folder names (which are a hassle with skraper) and simplemenu configs. I would end up reconfiguring a lot of things myself, so I might as well start fresh. Also by doing things myself I learn how OD beta and adam work at a deeper level.
 
 ## fake08 vs tac08
 - tac08 has better sound output and maintains the 1:1 ratio
@@ -19,12 +21,7 @@
 - regba has better performance
 
 ## does the OD beta auto-expand the ext4 partition?
-- no, that must be done manually
+No, that's only a feature in the adam image. ext4 expansion must be done manually.
 
 ## are there any non-beta apps that are worth keeping after upgrading to beta
-- no, they all don't work or are outdated
-
-## must the external sd card be unnamed to work?
-- my theory is that restriction is just for Adam so it can set up symlinks properly.
-    - confirmed by eduardo
-- will the apps in the /apps folder still show if it has a name other than sdcard?
+None of the stock apps work in beta, or at best they are very outdated.
