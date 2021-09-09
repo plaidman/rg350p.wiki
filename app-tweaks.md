@@ -39,6 +39,7 @@
 - file browser: 
 - cores?:
 - cache?:
+- cheats
 - vsync: on
 
 ## input settings -> hotkeys
