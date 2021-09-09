@@ -19,7 +19,7 @@
     - interframe blending: on (lcd ghosting)
     - frame skipping: Auto or 0
 - input settings
-    - l-analog in-game binding: gba d-pad
+    - L-analog in-game binding: gba d-pad
 - hotkeys
     - fast forward while held: R2
 - symlink to external bios file
