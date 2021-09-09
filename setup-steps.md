@@ -12,11 +12,11 @@
     - use `applePi baker` or `partition magic`
 
 ## secondary SD card
-1) format fat32 **without a label**
+1) format fat32 without a label*
     - win: `fat32format` will format without a label
     - mac: `disk utility` will force you to set a label
         - you can use a windows computer "view properties" to remove the label
-    - MAC NOTE: these instructions assume no label but you can make it work with a label
+    - * MAC NOTE: these instructions assume no label but you can make it work with a label
         - anywhere `/media/sdcard` is referenced, substitute `sdcard` with your card label
         - edit pybackup app config (see app tweaks page)
     - TODO verify sdcard is mounted as the label name, external apps still work
