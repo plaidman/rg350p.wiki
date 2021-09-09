@@ -38,6 +38,11 @@
 1) add apps into `/media/sdcard/apps`
 1) reboot device
 
-## simplemenu
-
 ## retroarch
+1) retroarch.opk goes in `/media/sdcard/apps`
+1) .retroarch folder goes in `/media/data/local/home`
+    - TODO maybe move cores into secondary card?
+    - might be easier to update those with the apps
+1) follow configs in the app tweaks page
+
+## simplemenu
