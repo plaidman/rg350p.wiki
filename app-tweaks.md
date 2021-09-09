@@ -3,6 +3,7 @@
 <details>
 <summary>pcsx4all</summary>
 
+### pcsx4all
 - gpu settings
     - (hw) keep aspect: off
 - core settings
