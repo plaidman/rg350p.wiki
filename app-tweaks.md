@@ -66,15 +66,27 @@
 
 # retroarch
 
-### folder settings
-- bios: 
-- file browser: 
-- cores?:
-- cache?:
-- cheats
-- vsync: on
+### directory settings
+- system/bios: `/media/sdcard/bios`
+- file browser: `/media/sdcard/roms`
+- cache: `/tmp`
 
 ### input settings -> hotkeys
+
+### user interface
+- show advanced settings: on
+- appearance
+    - menu color theme: `solarized dark`, `tango dark`, `gruvbox dark`
+
+### on screen notifications
+- on-screen notifications: on
+- notitification visibility
+    - display framerate: on
+
+### frame throttle
+- rewind
+    - rewind support: on
+    - rewind frames: 20
 
 ### prboom config
 - turn off 'look in parent folders for iwads'
