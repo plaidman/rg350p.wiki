@@ -1,8 +1,7 @@
 # standalone emulators and apps
 
-### pcsx 4 all
-<details>
-<summary><h4>Click to expand!<h4></summary>
+### <details>
+<summary>Click to expand!</summary>
 
 - gpu settings
     - (hw) keep aspect: off
