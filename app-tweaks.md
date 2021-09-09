@@ -1,6 +1,6 @@
 # standalone emulators and apps
 
-## pcsx 4 all
+### pcsx 4 all
 - gpu settings
     - (hw) keep aspect: off
 - core settings
@@ -9,33 +9,33 @@
     - menu toggle combo: none (power will still work)
 - TODO symlink cheats folder?
 
-## regba
+### regba
 - display settings
     - image scaling: hardware
 - symlink to external bios file
     - `ln -s /media/sdcard/bios/gba_bios.bin ~/.gpsp/gba_bios.bin`
 
-## openXcom
+### openXcom
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
 - TFTD files go in `/media/data/local/home/.openxcom/TFTD`
 - TODO symlink to external game files
 - switch between them in the mods menu
     - [currently TFTD has problems with an invalid image format](https://github.com/OpenDingux/buildroot/issues/66)
 
-## easyrpg
+### easyrpg
 - load `RPG_RT.exe` in game folders
 - symlink to external rtp files
     - `ln -s /media/sdcard/bios/rtp/2000 ~/.easyrpg/rtp2k`
     - `ln -s /media/sdcard/bios/rtp/2003 ~/.easyrpg/rtp2k3`
 
-## streets of rage remake
+### streets of rage remake
 - video options
     - vsync: yes
     - shadows: rounded (may help stability)
 
 # retroarch
 
-## folder settings
+### folder settings
 - bios: 
 - file browser: 
 - cores?:
@@ -43,12 +43,11 @@
 - cheats
 - vsync: on
 
-## input settings -> hotkeys
+### input settings -> hotkeys
 
-
-## prboom config
+### prboom config
 - turn off 'look in parent folders for iwads'
 - configure controls for analog
 
-## tyrquake config
+### tyrquake config
 - configure controls for analog
