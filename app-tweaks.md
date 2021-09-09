@@ -7,7 +7,7 @@
     - hle emulated bios: off
     - set bios file: to external bios file
     - menu toggle combo: none (power will still work)
-- symlink cheats folder?
+- TODO symlink cheats folder?
 
 ## regba
 - display settings
