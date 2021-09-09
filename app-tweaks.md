@@ -12,9 +12,8 @@
 - TODO symlink cheats folder?
 </details>
 
-### regba
 <details>
-<summary>Click to expand!</summary>
+<summary>regba</summary>
 
 - display settings
     - image scaling: hardware
@@ -22,9 +21,8 @@
     - `ln -s /media/sdcard/bios/gba_bios.bin ~/.gpsp/gba_bios.bin`
 </details>
 
-### openXcom
 <details>
-<summary>Click to expand!</summary>
+<summary>open xcom</summary>
 
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
 - TFTD files go in `/media/data/local/home/.openxcom/TFTD`
@@ -33,9 +31,8 @@
     - [currently TFTD has problems with an invalid image format](https://github.com/OpenDingux/buildroot/issues/66)
 </details>
 
-### easyrpg
 <details>
-<summary>Click to expand!</summary>
+<summary>easyrpg</summary>
 
 - load `RPG_RT.exe` in game folders
 - symlink to external rtp files
@@ -43,9 +40,8 @@
     - `ln -s /media/sdcard/bios/rtp/2003 ~/.easyrpg/rtp2k3`
 </details>
 
-### streets of rage remake
 <details>
-<summary>Click to expand!</summary>
+<summary>streets of rage remake</summary>
 
 - video options
     - vsync: yes
