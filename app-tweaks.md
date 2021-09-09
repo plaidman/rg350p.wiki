@@ -2,7 +2,7 @@
 
 ### pcsx 4 all
 <details>
-<summary>Click to expand!</summary>
+<summary><h3>Click to expand!<h3></summary>
 
 - gpu settings
     - (hw) keep aspect: off
