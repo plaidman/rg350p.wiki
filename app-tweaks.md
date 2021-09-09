@@ -10,7 +10,7 @@
     - menu toggle combo: none (power will still work)
 - optional settings
     - dithering: on (looks better but may cause slowdown)
-    - frameskip: Auto or 0 (for games that don't run well)
+    - frameskip: Auto (for games that don't run well)
 
 ## regba
 - display settings
@@ -19,7 +19,7 @@
     - interframe blending: on (lcd ghosting)
     - frame skipping: Auto or 0
 - input settings
-    - L-analog in-game binding: gba d-pad
+    - analog binding: gba d-pad
 - hotkeys
     - fast forward while held: R2
 - symlink to external bios file
