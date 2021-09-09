@@ -62,6 +62,7 @@
 
 - video options
     - vsync: yes
+- optional
     - shadows: rounded (may help stability)
 ---
 </details>
