@@ -1,9 +1,7 @@
 # standalone emulators and apps
 
-<details>
-<summary>pcsx4all</summary>
+<details><summary><b>pcsx4all</b></summary>
 
-### pcsx4all
 - gpu settings
     - (hw) keep aspect: off
 - core settings
@@ -11,42 +9,44 @@
     - set bios file: to external bios file
     - menu toggle combo: none (power will still work)
 - TODO symlink cheats folder?
+---
 </details>
 
-<details>
-<summary>regba</summary>
+
+<details><summary><b>regba</b></summary>
 
 - display settings
     - image scaling: hardware
 - symlink to external bios file
     - `ln -s /media/sdcard/bios/gba_bios.bin ~/.gpsp/gba_bios.bin`
+---
 </details>
 
-<details>
-<summary>open xcom</summary>
+<details><summary><b>open xcom</b></summary>
 
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
 - TFTD files go in `/media/data/local/home/.openxcom/TFTD`
 - TODO symlink to external game files
 - switch between them in the mods menu
     - [currently TFTD has problems with an invalid image format](https://github.com/OpenDingux/buildroot/issues/66)
+---
 </details>
 
-<details>
-<summary>easyrpg</summary>
+<details><summary><b>easyrpg</b></summary>
 
 - load `RPG_RT.exe` in game folders
 - symlink to external rtp files
     - `ln -s /media/sdcard/bios/rtp/2000 ~/.easyrpg/rtp2k`
     - `ln -s /media/sdcard/bios/rtp/2003 ~/.easyrpg/rtp2k3`
+---
 </details>
 
-<details>
-<summary>streets of rage remake</summary>
+<details><summary><b>streets of rage remake</b></summary>
 
 - video options
     - vsync: yes
     - shadows: rounded (may help stability)
+---
 </details>
 
 # retroarch
