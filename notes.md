@@ -26,4 +26,5 @@
 
 ## must the external sd card be unnamed to work?
 - my theory is that restriction is just for Adam so it can set up symlinks properly.
+    - confirmed by eduardo
 - will the apps in the /apps folder still show if it has a name other than sdcard?
