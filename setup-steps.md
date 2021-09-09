@@ -12,16 +12,19 @@
     - use `applePi baker` or `partition magic`
 
 ## secondary SD card
-1) format fat32 without a label
-    - use `fat32format` (windows only)
-    - I haven't been able to figure out a mac solution
-    - TODO test if this works with a label - it'll work except the symlinks need to be changed
+1) format fat32 **without a label**
+    - win: `fat32format` will format without a label
+    - mac: `disk utility` will force you to set a label
+        - you can use a windows computer "view properties" to remove the label
+    - MAC NOTE: these instructions assume no label but you can make it work with a label
+        - anywhere `/media/sdcard` is referenced, substitute `sdcard` with your card label
+    - TODO verify sdcard is mounted as the label name, external apps still work
 1) root folders
     - `apps`
     - `bios`
     - `backups`
     - `roms`
-1) populate `roms`, `bios`, `cheats` folders
+1) populate `roms` and `bios` folders
 1) add opendingux beta .opk file to `apps`
 
 ## startup the device
@@ -34,15 +37,13 @@
     - delete `/media/data/local/share/xmame`
     - clean up `/media/data/local/home/.gmenu2x/sections/`
     - clean up hidden `.*` config folders in `/media/data/local/home`
-1) add apps into `/media/sdcard/apps`
-1) reboot device
+1) add standalone apps into `/media/sdcard/apps`
+1) see app tweaks page for further customization
 
 ## install retroarch
 1) retroarch.opk -> `/media/sdcard/apps`
 1) .retroarch folder -> `/media/data/local/home`
 1) polygraf .so files -> `/media/data/local/home/.retroarch/cores`
-    - TODO maybe move cores into secondary card?
-    - might be easier to update those with the apps
-1) follow configs in the app tweaks page
+1) see app tweaks page for further customization
 
 ## install simplemenu
