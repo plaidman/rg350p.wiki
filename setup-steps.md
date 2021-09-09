@@ -14,7 +14,7 @@
 ## secondary SD card
 1) format fat32 without a label
     - use `disk utility` or `fat32format`
-    - see notes section for details about labeled sd card
+    - see [notes section](https://github.com/plaidman/rg350p/wiki/notes#why-do-i-need-to-use-an-unlabeled-sd-card) for details about labeled sd card
 1) root folders
     - `apps`, `bios`, `backups`, `roms`
 1) populate `roms` and `bios` folders
