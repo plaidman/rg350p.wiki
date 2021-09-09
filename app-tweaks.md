@@ -11,10 +11,10 @@
     - hle emulated bios: off
     - set bios file: to external bios file
     - menu toggle combo: none (power will still work)
-- TODO symlink cheats folder?
+- optional
+    TODO: dithering and frameskip
 ---
 </details>
-
 
 <details>
 <summary><b><u>
@@ -23,6 +23,8 @@
 
 - display settings
     - image scaling: hardware
+- optional
+    - TODO: hotkeys and analog sticks
 - symlink to external bios file
     - `ln -s /media/sdcard/bios/gba_bios.bin ~/.gpsp/gba_bios.bin`
 ---
@@ -64,7 +66,18 @@
 ---
 </details>
 
+<details>
+<summary><b><u>
+  pybackup
+</u></b></summary>
+
+TODO
+---
+</details>
+
 # retroarch
+
+## mandatory settings
 
 ### directory settings
 - system/bios: `/media/sdcard/bios`
@@ -72,21 +85,26 @@
 - cache: `/tmp`
 
 ### input settings -> hotkeys
+- TODO
 
-### user interface
+## optional settings
+
+### better ui colors
 - show advanced settings: on
 - appearance
     - menu color theme: `solarized dark`, `tango dark`, `gruvbox dark`
 
-### on screen notifications
+### show fps
 - on-screen notifications: on
 - notitification visibility
     - display framerate: on
 
-### frame throttle
-- rewind
+### enable rewind support
+- frame throttle
     - rewind support: on
     - rewind frames: 20
+
+## core settings
 
 ### prboom config
 - turn off 'look in parent folders for iwads'
