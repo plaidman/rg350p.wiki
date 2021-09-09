@@ -23,3 +23,7 @@
 
 ## are there any non-beta apps that are worth keeping after upgrading to beta
 - no, they all don't work or are outdated
+
+## must the external sd card be unnamed to work?
+- my theory is that restriction is just for Adam so it can set up symlinks properly.
+- will the apps in the /apps folder still show if it has a name other than sdcard?
