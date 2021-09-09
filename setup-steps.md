@@ -46,4 +46,4 @@
     - might be easier to update those with the apps
 1) follow configs in the app tweaks page
 
-## simplemenu
+## install simplemenu
