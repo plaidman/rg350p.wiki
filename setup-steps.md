@@ -39,8 +39,9 @@
 1) reboot device
 
 ## retroarch
-1) retroarch.opk goes in `/media/sdcard/apps`
-1) .retroarch folder goes in `/media/data/local/home`
+1) retroarch.opk -> `/media/sdcard/apps`
+1) .retroarch folder -> `/media/data/local/home`
+1) polygraf .so files -> `/media/data/local/home/.retroarch/cores`
     - TODO maybe move cores into secondary card?
     - might be easier to update those with the apps
 1) follow configs in the app tweaks page
