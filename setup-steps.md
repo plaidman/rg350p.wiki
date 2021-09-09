@@ -15,6 +15,7 @@
 1) format fat32 without a label
     - use `fat32format` (windows only)
     - I haven't been able to figure out a mac solution
+    - TODO test if this works with a label - it'll work except the symlinks need to be changed
 1) root folders
     - `apps`
     - `bios`
