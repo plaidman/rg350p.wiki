@@ -5,23 +5,12 @@
     - (hw) keep aspect: off
 - core settings
     - hle emulated bios: off
-    - skip bios logos: off
     - set bios file: to external bios file
     - menu toggle combo: none (power will still work)
-- optional settings
-    - dithering: on (looks better but may cause slowdown)
-    - frameskip: Auto (for games that don't run well)
 
 ## regba
 - display settings
     - image scaling: hardware
-    - color correction: on
-    - interframe blending: on (lcd ghosting)
-    - frame skipping: Auto or 0
-- input settings
-    - analog binding: gba d-pad
-- hotkeys
-    - fast forward while held: R2
 - symlink to external bios file
     - `ln -s /media/sdcard/bios/gba_bios.bin ~/.gpsp/gba_bios.bin`
 
