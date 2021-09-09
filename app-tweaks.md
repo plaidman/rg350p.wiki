@@ -41,10 +41,13 @@
 # retroarch
 
 ## folder settings
-TODO
+- bios: 
+- file browser: 
+- cores?:
+- cache?:
 
-## input settings
-TODO
+## input settings -> hotkeys
+
 
 ## prboom config
 - turn off 'look in parent folders for iwads'
