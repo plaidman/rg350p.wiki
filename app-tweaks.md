@@ -30,7 +30,7 @@
 ## streets of rage remake
 - video options
     - vsync: yes
-    - shadows: rounded (if you get crashes)
+    - shadows: rounded (may help stability)
 
 # retroarch
 
