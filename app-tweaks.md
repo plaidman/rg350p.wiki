@@ -1,6 +1,9 @@
 # standalone emulators and apps
 
-<details><summary><b><u>pcsx4all<u></b></summary>
+<details>
+<summary><b><u>
+  pcsx4all
+</u></b></summary>
 
 - gpu settings
     - (hw) keep aspect: off
@@ -13,7 +16,10 @@
 </details>
 
 
-<details><summary><b>regba</b></summary>
+<details>
+<summary><b><u>
+  regba
+</u></b></summary>
 
 - display settings
     - image scaling: hardware
@@ -22,7 +28,10 @@
 ---
 </details>
 
-<details><summary><b>open xcom</b></summary>
+<details>
+<summary><b><u>
+  open xcom
+</u></b></summary>
 
 - UFO files go in `/media/data/local/home/.openxcom/UFO`
 - TFTD files go in `/media/data/local/home/.openxcom/TFTD`
@@ -32,7 +41,10 @@
 ---
 </details>
 
-<details><summary><b>easyrpg</b></summary>
+<details>
+<summary><b><u>
+  easyrpg
+</u></b></summary>
 
 - load `RPG_RT.exe` in game folders
 - symlink to external rtp files
@@ -41,7 +53,10 @@
 ---
 </details>
 
-<details><summary><b>streets of rage remake</b></summary>
+<details>
+<summary><b><u>
+  streets of rage remake
+</u></b></summary>
 
 - video options
     - vsync: yes
