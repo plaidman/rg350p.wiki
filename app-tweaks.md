@@ -72,7 +72,9 @@
   pybackup
 </u></b></summary>
 
-- TODO
+- if your sdcard has a label
+    - edit `/media/data/local/home/.py_backup/config.ini`
+    - change the `destination_directory` to where your SD card is mounted
 ---
 </details>
 
