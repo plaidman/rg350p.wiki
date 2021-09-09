@@ -21,7 +21,6 @@
     - `bios`
     - `backups`
     - `roms`
-    - `cheats`
 1) populate `roms`, `bios`, `cheats` folders
 1) add opendingux beta .opk file to `apps`
 
