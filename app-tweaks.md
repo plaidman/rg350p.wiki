@@ -190,6 +190,6 @@
   mame 2003 and plus
 </u></b></summary>
 
-- make a tate mode controller profile
+- tate mode right analog stick
 ---
 </details>
