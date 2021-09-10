@@ -115,3 +115,6 @@
 
 ### tyrquake config
 - configure controls for analog
+
+### reminiscence
+- load .lev files
