@@ -109,10 +109,16 @@
 
 <details>
 <summary><b><u>
-  TODO input settings -> hotkeys
+  input settings -> hotkeys
 </u></b></summary>
 
-- TODO
+- menu toggle: none (power will work)
+- hotkey enable: select (2)
+- fast forward: r-stick right
+- slow motion: r1
+- rewind: r-stick left
+- load state: l2
+- save state: l1
 ---
 </details>
 
