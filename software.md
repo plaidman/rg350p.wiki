@@ -21,6 +21,7 @@
 |[Streets of Rage Remake](https://drive.google.com/open?id=1cKkZOzmYBQoocJadpLo2i8eDItSNAwCU)|5.1||
 |[Heboris (tetris)](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/heboris_gcw0.opk)||test this on the 480 screen|
 |game engines|-----|-----|
+|[ScummVM](https://github.com/citral23/scummvm-odbeta/releases/latest)||test this vs retroarch (full throttle)|
 |[EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)|21-Aug-2021|does this have an RA core?|
 |[OpenXCom](https://github.com/uncletrunks/OXCE-od/releases/latest)|20-Nov-2020||
 |native apps|-----|-----|
