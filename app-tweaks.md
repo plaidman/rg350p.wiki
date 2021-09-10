@@ -190,7 +190,6 @@
   mame 2003 and plus
 </u></b></summary>
 
-### mame2003 and plus
 - make a tate mode controller profile
 ---
 </details>
