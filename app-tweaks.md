@@ -78,6 +78,20 @@
 ---
 </details>
 
+<details>
+<summary><b><u>
+  super mario 64 port
+</u></b></summary>
+
+- sm64config.txt
+    - fullscreen true
+    - key_a 312
+    - key_b 42
+    - key_r 15
+    - key_z 14
+---
+</details>
+
 # retroarch
 
 ## mandatory settings
