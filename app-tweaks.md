@@ -114,6 +114,8 @@
 - configure controls for analog
 - swap fire button to R1
 - turn on rumble
+- tnt & plutonium can't go in the same directory as sigil & doom
+    - otherwise sigil will try to load plutonium as its iwad
 
 ### tyrquake config
 - configure controls for analog
