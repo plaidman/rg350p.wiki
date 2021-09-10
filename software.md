@@ -13,7 +13,6 @@
 |[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5|pcsx4all_rg350_odbeta.opk|
 |[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)|04-Sep-2021|pcsx4all_gcw0.opk|
 |[PocketSNES](https://github.com/m45t3r/PocketSNES/releases/latest)|24-Oct-2020||
-|[ReGBA](https://github.com/jdgleaver/ReGBA/releases/latest)|1.9.1||
 |[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|0.1.2||
 |[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|02-Sep-2021||
 |native games|-----|-----|
