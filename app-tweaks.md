@@ -18,20 +18,6 @@
 
 <details>
 <summary><b><u>
-  regba
-</u></b></summary>
-
-- display settings
-    - image scaling: hardware
-- optional
-    - TODO: hotkeys and analog sticks
-- symlink to external bios file
-    - `ln -s /media/sdcard/bios/gba_bios.bin ~/.gpsp/gba_bios.bin`
----
-</details>
-
-<details>
-<summary><b><u>
   open xcom
 </u></b></summary>
 
