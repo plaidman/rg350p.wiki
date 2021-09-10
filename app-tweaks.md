@@ -96,46 +96,101 @@
 
 ## mandatory settings
 
-### directory settings
+<details>
+<summary><b><u>
+  directory settings
+</u></b></summary>
+
 - system/bios: `/media/sdcard/bios`
 - file browser: `/media/sdcard/roms`
 - cache: `/tmp`
+---
+</details>
 
-### input settings -> hotkeys
+<details>
+<summary><b><u>
+  TODO input settings -> hotkeys
+</u></b></summary>
+
 - TODO
+---
+</details>
 
 ## optional settings
 
-### better ui colors
+<details>
+<summary><b><u>
+  ui colors
+</u></b></summary>
+
 - show advanced settings: on
 - appearance
     - menu color theme: `solarized dark`, `tango dark`, `gruvbox dark`
+---
+</details>
 
-### show fps
+<details>
+<summary><b><u>
+  show fps
+</u></b></summary>
+
 - on-screen notifications: on
 - notitification visibility
     - display framerate: on
+---
+</details>
 
-### enable rewind support
+<details>
+<summary><b><u>
+  enable rewind support
+</u></b></summary>
+
 - frame throttle
     - rewind support: on
     - rewind frames: 20
+---
+</details>
 
 ## core settings
 
-### prboom config
+<details>
+<summary><b><u>
+  prboom
+</u></b></summary>
+
 - turn off 'look in parent folders for iwads'
 - configure controls for analog
 - swap fire button to R1
 - turn on rumble
 - tnt & plutonium can't go in the same directory as sigil & doom
     - otherwise sigil will try to load plutonium as its iwad
+---
+</details>
 
-### tyrquake config
+<details>
+<summary><b><u>
+  tyrquake
+</u></b></summary>
+
 - configure controls for analog
+---
+</details>
 
-### reminiscence
+<details>
+<summary><b><u>
+  reminiscence
+</u></b></summary>
+
 - load .lev files
+---
+</details>
+
+<details>
+<summary><b><u>
+  mame 2003 and plus
+</u></b></summary>
 
 ### mame2003 and plus
 - make a tate mode controller profile
+---
+</details>
