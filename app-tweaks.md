@@ -112,9 +112,14 @@
 ### prboom config
 - turn off 'look in parent folders for iwads'
 - configure controls for analog
+- swap fire button to R1
+- turn on rumble
 
 ### tyrquake config
 - configure controls for analog
 
 ### reminiscence
 - load .lev files
+
+### mame2003 and plus
+- make a tate mode controller profile
