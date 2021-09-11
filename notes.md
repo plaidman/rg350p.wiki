@@ -6,6 +6,9 @@ Adam image comes preconfigured with the assumption that the SD card will be moun
 ## why am I not using adam
 Adam image is opinionated about a lot of things like folder names (which are a hassle with skraper) and simplemenu configs. I would end up reconfiguring a lot of things myself, so I might as well start fresh. Also by doing things myself I learn how OD beta and adam work at a deeper level.
 
+## scummvm retroarch vs standalone
+- standalone has compatibility with more games (7th guest)
+
 ## fake08 vs tac08
 - tac08 has better sound output and maintains the 1:1 ratio
 - fake08 has better compatibility with newer games (celeste 2)
