@@ -19,10 +19,11 @@ Adam image is opinionated about a lot of things like folder names (which are a h
 - blabla might have better compatibility but I haven't experienced it with my tests
     - blabla is more active currently so may add more improvements
 
-## regba standalone vs vba-next standalone vs gpsp retroarch
-- vba-next doesn't work with zip files
-- regba has better performance
-- gpsp seems to have equal performance to regba, but has the benefit of RA things
+## gba core comparison
+- vba-next standalone doesn't work with zip files
+- regba standalone has better performance
+- gpsp retroarch seems to have equal performance to regba, but has the benefit of RA things
+- mgba retroarch is slower than gpsp but may have better compatibility
 
 ## does the OD beta auto-expand the ext4 partition?
 No, that's only a feature in the adam image. ext4 expansion must be done manually.
