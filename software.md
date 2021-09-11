@@ -7,7 +7,7 @@
 |[SimpleMenu](https://github.com/fgl82/simplemenu/releases/latest)|||
 |[RetroArch](http://buildbot.libretro.com/nightly/dingux/mips32-odbeta/)|08-Sep-2021||
 |[Poly Unofficial Cores](https://github.com/Poligraf/opendingux_ra_cores_unofficial)|21-Jun-2021|all the .so files in beta folder|
-|[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer/releases/latest)|||
+|[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer/releases/latest)||for opk files to launch RA from gmenu|
 |standalone emulators|-----|-----|
 |[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|11-Aug-2021|fba-multi.opk|
 |[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5|pcsx4all_rg350_odbeta.opk|
