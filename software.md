@@ -11,7 +11,7 @@
 |standalone emulators|-----|-----|
 |[FBA](https://github.com/citral23/fba-sdl/releases/latest)|0.1||
 |[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5|pcsx4all_rg350_odbeta.opk|
-|[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)|04-Sep-2021|pcsx4all_gcw0.opk|
+|[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)||pcsx4all_gcw0.opk|
 |[PocketSNES](https://github.com/citral23/PocketSNES/releases/latest)|0.2||
 |[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|0.1.2||
 |[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|02-Sep-2021||
