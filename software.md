@@ -33,4 +33,6 @@
 |[SimUI Theme](https://github.com/dkodr/SimUI)|||
 |[Unified Theme](https://github.com/CatofEternalSadness/Unified-Theme)|||
 |[Megapixels Theme](https://github.com/jctots/sm-theme-megapixels)|||
+|[0A Theme](https://github.com/fgl82/0A)|||
+|[BigCody Theme](https://github.com/fgl82/BigCody)|||
 ||||
