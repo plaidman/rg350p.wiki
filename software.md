@@ -9,10 +9,10 @@
 |[Poly Unofficial Cores](https://github.com/Poligraf/opendingux_ra_cores_unofficial)|21-Jun-2021|all the .so files in beta folder|
 |[RA Installer](https://github.com/eduardofilo/RG350_auto_ra_installer/releases/latest)||for opk files to launch RA from gmenu|
 |standalone emulators|-----|-----|
-|[FBA](https://github.com/plrguez/fba-sdl/releases/latest)|11-Aug-2021|fba-multi.opk|
+|[FBA](https://github.com/citral23/fba-sdl/releases/latest)|0.1|fba-multi.opk|
 |[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5|pcsx4all_rg350_odbeta.opk|
 |[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)|04-Sep-2021|pcsx4all_gcw0.opk|
-|[PocketSNES](https://github.com/m45t3r/PocketSNES/releases/latest)|24-Oct-2020||
+|[PocketSNES](https://github.com/citral23/PocketSNES/releases/latest)|0.2||
 |[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|0.1.2||
 |[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|02-Sep-2021||
 |native games|-----|-----|
@@ -21,7 +21,7 @@
 |[Streets of Rage Remake](https://drive.google.com/open?id=1cKkZOzmYBQoocJadpLo2i8eDItSNAwCU)|5.1||
 |[Heboris (tetris)](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/heboris_gcw0.opk)||test this on the 480 screen|
 |game engines|-----|-----|
-|[ScummVM](https://github.com/citral23/scummvm-odbeta/releases/latest)||test this vs retroarch (full throttle)|
+|[ScummVM](https://github.com/citral23/scummvm-odbeta/releases/latest)|0.2||
 |[EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)|21-Aug-2021||
 |[OpenXCom](https://github.com/uncletrunks/OXCE-od/releases/latest)|20-Nov-2020||
 |native apps|-----|-----|
