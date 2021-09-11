@@ -4,7 +4,7 @@ Adam image comes preconfigured with the assumption that the SD card will be moun
 - edit pybackup config (see [app tweaks](https://github.com/plaidman/rg350p/wiki/app-tweaks#standalone-emulators-and-apps) page)
 
 ## why am I not using adam
-Adam image is opinionated about a lot of things like folder names (which are a hassle with skraper) and simplemenu configs. I would end up reconfiguring a lot of things myself, so I might as well start fresh. Also by doing things myself I learn how OD beta and adam work at a deeper level.
+Adam image is opinionated about a lot of things like folder names (which are a hassle with skraper) and simplemenu configs. I would end up reconfiguring a lot of things myself, so I might as well start fresh. Also by doing things myself I learn how OD beta (and adam itself) work at a deeper level.
 
 ## scummvm retroarch vs standalone
 - standalone has compatibility with more games (7th guest)
