@@ -18,21 +18,6 @@
 
 <details>
 <summary><b><u>
-  fceux
-</u></b></summary>
-
-- overclock
-    - overclock enabled: on
-    - vblank scanlines: 120 +/- (50% overclock)
-    - postrend scanlines: 120 +/- (50% overclock)
-- video
-    - video scaling: hardware
-    - clip sides: on
----
-</details>
-
-<details>
-<summary><b><u>
   open xcom
 </u></b></summary>
 
@@ -189,6 +174,18 @@
 </u></b></summary>
 
 - load .lev files
+---
+</details>
+
+<details>
+<summary><b><u>
+  fceumm
+</u></b></summary>
+
+- advanced system options: on
+    - restart the core
+- overclock: on
+- crop overscan: on
 ---
 </details>
 
