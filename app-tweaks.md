@@ -21,11 +21,13 @@
   open xcom
 </u></b></summary>
 
-- UFO files go in `/media/data/local/home/.openxcom/UFO`
-- TFTD files go in `/media/data/local/home/.openxcom/TFTD`
-- TODO symlink to external game files
+- install game files on sd card
+    - `/media/sdcard/games/xcom/ufo`
+    - `/media/sdcard/games/xcom/tftd`
+- symlink to external game files
+    - `ln -s /media/sdcard/games/xcom/ufo ~/.openxcom/UFO`
+    - `ln -s /media/sdcard/games/xcom/tftd ~/.openxcom/TFTD`
 - switch between them in the mods menu
-    - [currently TFTD has problems with an invalid image format](https://github.com/OpenDingux/buildroot/issues/66)
 ---
 </details>
 
@@ -34,7 +36,7 @@
   easyrpg
 </u></b></summary>
 
-- load `RPG_RT.exe` in game folders
+- in file selector, choose `RPG_RT.exe`
 - symlink to external rtp files
     - `ln -s /media/sdcard/bios/rtp/2000 ~/.easyrpg/rtp2k`
     - `ln -s /media/sdcard/bios/rtp/2003 ~/.easyrpg/rtp2k3`
@@ -58,6 +60,7 @@
   pybackup
 </u></b></summary>
 
+- todo add new folders for all our apps
 - if your sdcard has a label
     - edit `/media/data/local/home/.py_backup/config.ini`
     - change the `destination_directory` to where your SD card is mounted
@@ -69,7 +72,7 @@
   super mario 64 port
 </u></b></summary>
 
-- sm64config.txt
+- update `~/.sm64/sm64config.txt`
     - fullscreen true
     - key_a 312
     - key_b 42
