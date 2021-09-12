@@ -3,7 +3,7 @@
 |system files|-----|-----|
 |[RG3350/p Base Image](https://github.com/retrogamehandheld/RG-350/wiki/Firmware-and-Software-Updates)|23-Oct-2019||
 |[RG3350m Base Image](https://github.com/retrogamehandheld/rg350m/wiki/Firmware-and-software-updates)||use this with the 480p screen|
-|[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|04-Sep-2021|gcw0-update|
+|[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|12-Sep-2021|gcw0-update|
 |[SimpleMenu](https://github.com/fgl82/simplemenu/releases/latest)|10.2||
 |[RetroArch](http://buildbot.libretro.com/nightly/dingux/mips32-odbeta/)|08-Sep-2021||
 |[Poly Unofficial Cores](https://github.com/Poligraf/opendingux_ra_cores_unofficial)|21-Jun-2021|all the .so files in beta folder|
