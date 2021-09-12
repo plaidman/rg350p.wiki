@@ -37,9 +37,13 @@
 1) retroarch.opk -> `/media/sdcard/apps`
 1) .retroarch folder -> `/media/data/local/home`
 1) polygraf .so files -> `/media/data/local/home/.retroarch/cores`
-1) retroarch bin file -> `/media/data/local/bin`
-1) run the [.so wrapper creation script](https://github.com/plaidman/rg350p/blob/main/retroarch-wrapper.sh) to create scripts to use in simplemenu
-    - you can run it with `--clean` to remove the scripts
 1) see [app tweaks](https://github.com/plaidman/rg350p/wiki/app-tweaks#retroarch) page for further customization
 
 ## install simplemenu
+1) retroarch bin file -> `/media/data/local/bin`
+    - `chmod 777 retroarch_rg350_odbeta`
+1) [.so wrapper script](https://github.com/plaidman/rg350p/blob/main/retroarch.sh) -> `/media/local/bin`
+    - `chmod 777 retroarch.sh`
+1) simplemenu .opk file -> `/media/sdcard/apps`
+1) run the simplemenu app once to create default configs
+1) TODO
