@@ -98,8 +98,10 @@
   input settings -> hotkeys
 </u></b></summary>
 
+- confirm quit: on
 - menu toggle: none (power will work)
-- hotkey enable: select (2)
+- hotkey enable: select
+- quit: start
 - fast forward: r-stick right
 - slow motion: r1
 - rewind: r-stick left
