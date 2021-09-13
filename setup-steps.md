@@ -28,9 +28,9 @@
 1) delete non-beta apps through ssh/sftp
     - everything from `/media/data/apps/`
     - delete `/media/data/local/share/xmame`
-        - sudo password `od`
+        - sudo password is `od`
     - delete `/media/data/local/share/OpenBOR`
-        - sudo password `od`
+        - sudo password is `od`
     - clean up `/media/data/local/home/.gmenu2x/sections/`
     - clean up hidden `.*` config folders in `/media/data/local/home/`
 1) add standalone apps into `/media/data/apps/` or `/media/sdcard/apps/`
