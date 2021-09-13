@@ -56,3 +56,4 @@
 1) add [systems.ini](https://github.com/plaidman/rg350p/blob/main/simplemenu/section_groups/systems.ini) file into `/media/data/local/home/.simplemenu/section_groups/`
 1) add [loading.png](https://github.com/plaidman/rg350p/blob/main/simplemenu/loading.png) to `/media/data/local/share/opendingux/`
     - you may have to create the `opendingux` directory
+    - restart for loading.png to take effect
