@@ -40,7 +40,7 @@
 1) see [app tweaks](https://github.com/plaidman/rg350p/wiki/app-tweaks#retroarch) page for further customization
 
 ## install simplemenu
-**NOTE** these steps are very dependent on binary/.opk/.sh/.fgl locations and names. please double check and verify that everything matches or it will break.
+**NOTE** These steps are very dependent on binary/.opk/.sh/.fgl locations and names. please double check and verify that everything matches or it will break. Some of the default locations may have version numbers removed.
 1) retroarch bin file -> `/media/data/local/bin`
     - `chmod 777 retroarch_rg350_odbeta`
 1) [.so wrapper script](https://github.com/plaidman/rg350p/blob/main/simplemenu/retroarch.sh) -> `/media/local/bin`
