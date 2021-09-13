@@ -27,7 +27,8 @@
 1) toggle usb mode to Ethernet -> ECM
 1) delete non-beta apps through ssh/sftp
     - everything from `/media/data/apps/`
-    - delete `/media/data/local/share/xmame`
+    - delete `/media/data/local/share/xmame` (sudo pw `ob`)
+    - delete `/media/data/local/share/OpenBOR` (sudo pw `ob`)
     - clean up `/media/data/local/home/.gmenu2x/sections/`
     - clean up hidden `.*` config folders in `/media/data/local/home/`
 1) add standalone apps into `/media/data/apps/` or `/media/sdcard/apps/`
