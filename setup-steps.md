@@ -30,7 +30,7 @@
     - delete `/media/data/local/share/xmame`
     - clean up `/media/data/local/home/.gmenu2x/sections/`
     - clean up hidden `.*` config folders in `/media/data/local/home/`
-1) add standalone apps into `/media/data/apps/`
+1) add standalone apps into `/media/data/apps/` or `/media/sdcard/apps/`
 1) see [app tweaks](https://github.com/plaidman/rg350p/wiki/app-tweaks#standalone-emulators-and-apps) page for further customization
 
 ## install retroarch
