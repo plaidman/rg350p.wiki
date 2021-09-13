@@ -16,7 +16,7 @@
     - use `disk utility` or `fat32format`
     - see the [notes section](https://github.com/plaidman/rg350p/wiki/notes#why-do-i-need-to-use-an-unlabeled-sd-card) for details about using a labeled sd card
 1) root folders
-    - `apps`, `bios`, `backups`, `roms`
+    - `apps`, `games`, `bios`, `backups`, `roms`
 1) populate `roms` and `bios` folders
 1) add opendingux beta .opk file to `apps`
 
@@ -29,12 +29,12 @@
     - everything from `/media/data/apps/`
     - delete `/media/data/local/share/xmame`
     - clean up `/media/data/local/home/.gmenu2x/sections/`
-    - clean up hidden `.*` config folders in `/media/data/local/home`
-1) add standalone apps into `/media/sdcard/apps`
+    - clean up hidden `.*` config folders in `/media/data/local/home/`
+1) add standalone apps into `/media/data/apps/`
 1) see [app tweaks](https://github.com/plaidman/rg350p/wiki/app-tweaks#standalone-emulators-and-apps) page for further customization
 
 ## install retroarch
-1) retroarch.opk -> `/media/sdcard/apps`
+1) retroarch.opk -> `/media/data/apps`
 1) .retroarch folder -> `/media/data/local/home`
 1) polygraf .so files -> `/media/data/local/home/.retroarch/cores`
 1) see [app tweaks](https://github.com/plaidman/rg350p/wiki/app-tweaks#retroarch) page for further customization
@@ -44,6 +44,6 @@
     - `chmod 777 retroarch_rg350_odbeta`
 1) [.so wrapper script](https://github.com/plaidman/rg350p/blob/main/retroarch.sh) -> `/media/local/bin`
     - `chmod 777 retroarch.sh`
-1) simplemenu .opk file -> `/media/sdcard/apps`
+1) simplemenu .opk file -> `/media/data/apps`
 1) run the simplemenu app once to create default configs
 1) TODO
