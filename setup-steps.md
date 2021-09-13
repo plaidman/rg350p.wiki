@@ -27,8 +27,10 @@
 1) toggle usb mode to Ethernet -> ECM
 1) delete non-beta apps through ssh/sftp
     - everything from `/media/data/apps/`
-    - delete `/media/data/local/share/xmame` (sudo pw `ob`)
-    - delete `/media/data/local/share/OpenBOR` (sudo pw `ob`)
+    - delete `/media/data/local/share/xmame`
+        - sudo password `od`
+    - delete `/media/data/local/share/OpenBOR`
+        - sudo password `od`
     - clean up `/media/data/local/home/.gmenu2x/sections/`
     - clean up hidden `.*` config folders in `/media/data/local/home/`
 1) add standalone apps into `/media/data/apps/` or `/media/sdcard/apps/`
@@ -53,3 +55,4 @@
 1) remove all .ini files from `/media/data/local/home/.simplemenu/section_groups/`
 1) add [systems.ini](https://github.com/plaidman/rg350p/blob/main/simplemenu/section_groups/systems.ini) file into `/media/data/local/home/.simplemenu/section_groups/`
 1) add [loading.png](https://github.com/plaidman/rg350p/blob/main/simplemenu/loading.png) to `/media/data/local/share/opendingux/`
+    - you may have to create the `opendingux` directory
