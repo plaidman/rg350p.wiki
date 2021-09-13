@@ -22,11 +22,11 @@
 </u></b></summary>
 
 - install game files on sd card
-    - `/media/sdcard/games/xcom/ufo`
-    - `/media/sdcard/games/xcom/tftd`
+    - `/media/sdcard/roms/xcom/ufo`
+    - `/media/sdcard/roms/xcom/tftd`
 - symlink to external game files
-    - `ln -s /media/sdcard/games/xcom/ufo ~/.openxcom/UFO`
-    - `ln -s /media/sdcard/games/xcom/tftd ~/.openxcom/TFTD`
+    - `ln -s /media/sdcard/roms/xcom/ufo ~/.openxcom/UFO`
+    - `ln -s /media/sdcard/roms/xcom/tftd ~/.openxcom/TFTD`
 - switch between them in the mods menu
 ---
 </details>
