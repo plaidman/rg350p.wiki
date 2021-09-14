@@ -202,3 +202,13 @@
 - tate mode right analog stick
 ---
 </details>
+
+<details>
+<summary><b><u>
+  gambatte
+</u></b></summary>
+
+- gb colorization: auto
+- internal palette: gb - pocket
+---
+</details>
