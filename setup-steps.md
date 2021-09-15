@@ -57,3 +57,17 @@
 1) add [loading.png](https://github.com/plaidman/rg350p/blob/main/simplemenu/loading.png) to `/media/data/local/share/opendingux/`
     - you may have to create the `opendingux` directory
     - restart for loading.png to take effect
+1) add themes to theme folders
+
+## skraper to scrape for boxarts
+1) use the wizard, then add any additional missing systems
+1) game list -> gamelist type: `none`
+1) media
+    - delete 2nd media type
+    - media type: `image`
+    - output folder: %ROMROOTFOLDER%\media
+    - resize width to: `300`
+    - resize height to: `300`
+    - keep image ratio
+    - gamelist link: `no link`
+1) miscellaneous -> regions: `us,wor,eu,jp,ss`
