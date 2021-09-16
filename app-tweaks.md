@@ -93,12 +93,13 @@
 - confirm quit: on
 - menu toggle: none (power will work)
 - hotkey enable: select
-- fast forward (hold): r-stick right
-- slow motion (toggle): r1
-- load state: l2
-- save state: l1
+- fast forward (hold): R-stick right
+- slow motion (toggle): R1
+- load state: L2
+- save state: L1
 - quit: start
-- rewind: r-stick left
+- rewind: R-stick left
+- show fps: R3
 ---
 </details>
 
