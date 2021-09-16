@@ -87,29 +87,29 @@
 
 <details>
 <summary><b><u>
-  directory settings
-</u></b></summary>
-
-- system/bios: `/media/sdcard/bios`
-- file browser: `/media/sdcard/roms`
-- cache: `/tmp`
----
-</details>
-
-<details>
-<summary><b><u>
   input settings -> hotkeys
 </u></b></summary>
 
 - confirm quit: on
 - menu toggle: none (power will work)
 - hotkey enable: select
-- quit: start
-- fast forward: r-stick right
-- slow motion: r1
-- rewind: r-stick left
+- fast forward (hold): r-stick right
+- slow motion (toggle): r1
 - load state: l2
 - save state: l1
+- quit: start
+- rewind: r-stick left
+---
+</details>
+
+<details>
+<summary><b><u>
+  directory settings
+</u></b></summary>
+
+- system/bios: `/media/sdcard/bios`
+- file browser: `/media/sdcard/roms`
+- cache: `/tmp`
 ---
 </details>
 
