@@ -8,11 +8,12 @@ Adam image is opinionated about a lot of things like folder names (which are a h
 
 ## scummvm
 - standalone
-    - can't load games directly in simplemenu
+    - can't load games directly in simplemenu, only the UI
     - you can unsquashfs the .opk to modify the plugins/*.so files to reduce the size and loading time
     - you may be able to move the .so files externally in the ~/.scummvmrc file
 - retroarch
-    - can be loaded with simplemenu with a .svm file with the appropriate content
+    - games can be loaded directly with simplemenu with a .svm file with the appropriate content
+    - UI can also be loaded directly
     - don't need to add the game to the scummvm ui before playing it
         - though adding it beforehand may allow you to change scummvm-specific settings for it
     
