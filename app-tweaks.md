@@ -221,8 +221,8 @@
 </u></b></summary>
 
 - [libretro docs](https://docs.libretro.com/library/scummvm/)
-- requires a bios file
-- requires some initial main menu config
-- requires some setup per game
+    - requires a bios file
+    - some recommended initial main menu config
+    - some recommended setup per game
 ---
 </details>
