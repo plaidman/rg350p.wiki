@@ -13,6 +13,14 @@
     - menu toggle combo: none (power will still work)
 - optional
     - TODO: dithering and frameskip
+- fix for some games using dynarec (vagrant story)
+    - create a save point before the crash
+    - switch to core type: int
+    - load save point
+    - get past crash
+    - create another save point
+    - return back to core type: rec
+    - load the new save point
 ---
 </details>
 
