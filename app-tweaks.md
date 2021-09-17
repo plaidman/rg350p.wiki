@@ -60,7 +60,7 @@
   pybackup
 </u></b></summary>
 
-- todo add new folders for all our apps
+- TODO: update .ini and upload to github
 - if your sdcard has a label
     - edit `/media/data/local/home/.py_backup/config.ini`
     - change the `destination_directory` to where your SD card is mounted
@@ -156,11 +156,12 @@
   prboom
 </u></b></summary>
 
+- requires a [bios file](https://docs.libretro.com/library/prboom/)
 - turn off 'look in parent folders for iwads'
 - configure controls for analog
 - swap fire button to R1
 - turn on rumble
-- tnt & plutonium can't go in the same directory as sigil & doom
+- sigil & doom must be in a folder by themselves
     - otherwise sigil will try to load plutonium as its iwad
 ---
 </details>
@@ -211,5 +212,17 @@
 
 - gb colorization: auto
 - internal palette: gb - pocket
+---
+</details>
+
+<details>
+<summary><b><u>
+  scummvm
+</u></b></summary>
+
+- [libretro docs](https://docs.libretro.com/library/scummvm/)
+- requires a bios file
+- requires some initial main menu config
+- requires some setup per game
 ---
 </details>
