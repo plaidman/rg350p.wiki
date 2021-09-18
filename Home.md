@@ -4,6 +4,7 @@
 - [rgc simplemenu guide, for themes](https://retrogamecorps.com/2020/08/19/guide-simplemenu-on-the-rg350/#Configure)
 - [Mario 64 Port, for key remap](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)
 - [adam hotkey reference](https://github.com/eduardofilo/RG350_adam_image/blob/master/resources/Adam.Image.Cheatsheet.v1.2.pdf)
+- [.opk and .desktop file format](https://github.com/gcwnow/buildroot/wiki/Package-file-format)
 
 ---
 
