@@ -13,14 +13,23 @@ Adam image is opinionated about a lot of things like folder names (which are a h
     - don't need to add the game to the scummvm ui before playing it
         - though adding it beforehand may allow you to change scummvm-specific settings for it
 - standalone
-    - can't load games directly in simplemenu, only the UI
-    - you can unsquashfs the .opk to reduce the size and loading time
-        - you can remove plugins/*.so files or the ./fluidsynth module to reduce the file size
-    - TODO move .so files into a different directory, and update the .scummvmrc file to see if it works
-    - TODO 
-    - TODO 
-    - TODO 
-    - TODO 
+    - can't load games directly in simplemenu, only the UI (yet)
+    - resize the opk
+        - TODO you can unsquashfs the .opk to reduce the size and loading time
+            - you can remove plugins/*.so files or the ./fluidsynth module to reduce the file size
+        - TODO move .so files into a different directory, and update the .scummvmrc file to see if it works
+    - experiment with sm loading the opk ui
+        - TODO setup .fgl file to run the standard .opk directly
+        - TODO setup .fgl file to run the standard .opk through opkrun
+        - TODO setup .fgl file to run the standard .opk through opkrun and `-m default.gcw0.desktop`
+    - sm load games directly
+        - TODO setup SM to load .scummvm files
+        - TODO setup a new asdf.desktop file to accept .scummvm files
+        - TODO change it to zsdf.desktop and see if .scummvm file still works
+            - this will test the theory about alphabetical ordering for opkrun
+        - TODO change it to asdf.blahtop and see if it's runnable in opkrun with -m
+    - fix myst
+        - TODO test citra's steps for myst
     
 
 ## fake08 vs tac08
