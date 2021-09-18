@@ -7,15 +7,20 @@ Adam image comes preconfigured with the assumption that the SD card will be moun
 Adam image is opinionated about a lot of things like folder names (which are a hassle with skraper) and simplemenu configs. I would end up reconfiguring a lot of things myself, so I might as well start fresh. Also by doing things myself I learn how OD beta (and adam itself) work at a deeper level.
 
 ## scummvm
-- standalone
-    - can't load games directly in simplemenu, only the UI
-    - you can unsquashfs the .opk to modify the plugins/*.so files to reduce the size and loading time
-    - you may be able to move the .so files externally in the ~/.scummvmrc file
 - retroarch
-    - games can be loaded directly with simplemenu with a .svm file with the appropriate content
+    - games can be loaded directly with simplemenu with a .scummvm file with the appropriate content
     - UI can also be loaded directly
     - don't need to add the game to the scummvm ui before playing it
         - though adding it beforehand may allow you to change scummvm-specific settings for it
+- standalone
+    - can't load games directly in simplemenu, only the UI
+    - you can unsquashfs the .opk to reduce the size and loading time
+        - you can remove plugins/*.so files or the ./fluidsynth module to reduce the file size
+    - TODO move .so files into a different directory, and update the .scummvmrc file to see if it works
+    - TODO 
+    - TODO 
+    - TODO 
+    - TODO 
     
 
 ## fake08 vs tac08
