@@ -12,24 +12,44 @@ Adam image is opinionated about a lot of things like folder names (which are a h
     - UI can also be loaded directly
     - don't need to add the game to the scummvm ui before playing it
         - though adding it beforehand may allow you to change scummvm-specific settings for it
-- standalone
-    - can't load games directly in simplemenu, only the UI (yet)
+- standalone testing
     - resize the opk
-        - TODO you can unsquashfs the .opk to reduce the size and loading time
-            - you can remove plugins/*.so files or the ./fluidsynth module to reduce the file size
-        - TODO move .so files into a different directory, and update the .scummvmrc file to see if it works
+        - unsquashfs, then mksquashfs to be sure this works
+            - it does!
+        - you can unsquashfs the .opk to reduce the size and loading time
+            - you can remove plugins/*.so files, engine-data/whatever or the ./fluidsynth module to reduce the file size
+        - move .so files into a different directory, and update the .scummvmrc file to see if it works
+            - it works, but it doesn't reduce the loading time
     - experiment with sm loading the opk ui
-        - TODO setup .fgl file to run the standard .opk directly
-        - TODO setup .fgl file to run the standard .opk through opkrun
-        - TODO setup .fgl file to run the standard .opk through opkrun and `-m default.gcw0.desktop`
+        - setup .fgl file to run the standard .opk directly
+            - it works!
+        - setup .fgl file to run the standard .opk through opkrun
+            - it doesn't work with .fgl file! =(
+            - but it does work if you use a .sh file instead
+        - setup .fgl file to run the standard .opk through opkrun and `-m default.gcw0.desktop`
+            - works with .sh file, not .fgl
     - sm load games directly
-        - TODO setup SM to load .scummvm files
-        - TODO setup a new asdf.desktop file to accept .scummvm files
+        - test .svm and .scummvm files (with short name contents) in `retroarch.sh scummvm`
+            - both works!
+        - switch scummvm to use the .opk file
+            - loads the UI
+        - setup a new asdf.desktop file to accept .scummvm files
+            - gmenu shows two copies, and it correctly shows the rom select
+        - set up the scummvm.sh file to handle a game file
+            - if using standalone, game file must contain the game ID, e.g. `bladerunner-win`
+            - if using retroarch, game file must contain the shortname, e.g. `bladerunner`
         - TODO change it to zsdf.desktop and see if .scummvm file still works
             - this will test the theory about alphabetical ordering for opkrun
         - TODO change it to asdf.blahtop and see if it's runnable in opkrun with -m
+        - TODO what happens if I give a rom name to a desktop file that doesn't have %f?
+        - TODO if a game is stored in the UI with different settings, and I give it a --path attribute, will it keep those settings?
+        - TODO check if Russ' scummvm instructions work with RA scummvm
     - fix myst
         - TODO test citra's steps for myst
+    - things to add to app setup
+        - keymapper, you can set the scummvm menu to HOME button
+        - scummvm.sh file
+        - instructions for .svm or .scummvm files
     
 
 ## fake08 vs tac08
