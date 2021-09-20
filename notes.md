@@ -38,11 +38,15 @@ Adam image is opinionated about a lot of things like folder names (which are a h
         - set up the scummvm.sh file to handle a game file
             - if using standalone, game file must contain the game ID, e.g. `bladerunner-win`
             - if using retroarch, game file must contain the shortname, e.g. `bladerunner`
-        - TODO change it to zsdf.desktop and see if .scummvm file still works
+        - change it to zsdf.desktop and see if .scummvm file still works
             - this will test the theory about alphabetical ordering for opkrun
-        - TODO change it to asdf.blahtop and see if it's runnable in opkrun with -m
-        - TODO what happens if I give a rom name to a desktop file that doesn't have %f?
-        - TODO if a game is stored in the UI with different settings, and I give it a --path attribute, will it keep those settings?
+            - it loads into the UI, not the game
+        - change it to asdf.blahtop and see if it's runnable in opkrun with -m
+            - nope opkrun doesn't load a metadata file that isn't .desktop
+        - what happens if I give a rom name to a desktop file that doesn't have %f?
+            - it acts as though the file wasn't passed in
+        - if a game is stored in the UI with different settings, and I give it a --path attribute, will it keep those settings?
+            - --path doesn't seem to work afaik, it loads the UI
         - TODO check if Russ' scummvm instructions work with RA scummvm
     - fix myst
         - TODO test citra's steps for myst
