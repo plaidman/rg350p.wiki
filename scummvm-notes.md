@@ -19,15 +19,27 @@
 - if you want to `-m other.desktop` file, you must run opkrun with a .sh file, not a .fgl
 
 ## smenu load games directly
-- setup a new asdf.desktop file to accept .scummvm files
+- setup a new asdf.desktop file to accept .svm files
     - gmenu shows two copies, and the correct one shows the rom select
-    - smenu loads the game properly when selecting the .scummvm file
-- change it to zsdf.desktop and see if .scummvm file still works
+    - smenu loads the game properly when selecting the .svm file
+- change it to zsdf.desktop and see if .svm file still works
     - this will test the theory about alphabetical ordering for opkrun
     - it loads into the UI, not the game
 - change it to asdf.blahtop and see if it's runnable in opkrun with -m
     - nope opkrun doesn't load a metadata file that isn't .desktop
 - CONCLUSION: to make this work with smenu, we must create a new .desktop file that comes alphabetically before the UI one.
+
+## creating the game detector script
+when adding a game with --add, the output looks something like this:
+```
+Game Added:
+  Target:   bladerunner-win
+  GameID:   bladerunner:bladerunner
+  Name:     Blade Runner (Windows/English)
+  Language: English
+  Platform: Windows
+```
+we can loop through directories, calling --add --recursive, then for each time we see "Game Added:" we can create a <name>.svm file with the contents of <target>
 
 ## other experimentation
 - if a game is stored in the UI with different settings, and I give it a --path attribute, will it keep those settings?
@@ -36,4 +48,5 @@
     - TODO test citra's steps for myst
 - things to add to app setup
     - keymapper, you can set the scummvm menu to HOME button
-    - instructions for .svm or .scummvm files
+    - instructions for .svm files
+
