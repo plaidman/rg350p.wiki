@@ -40,7 +40,7 @@ Game Added:
   Language: English
   Platform: Windows
 ```
-we can loop through directories, calling --add --recursive, then for each time we see "Game Added:" we can create a <name>.svm file with the contents of <target>
+we can loop through directories, calling --add --recursive, then for each time we see "Game Added:" we can create a (name).svm file with the contents of (target)
 
 ## other experimentation
 - if a game is stored in the UI with different settings, and I give it a --path attribute, will it keep those settings?
