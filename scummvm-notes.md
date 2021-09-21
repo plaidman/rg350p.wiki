@@ -19,6 +19,7 @@
 - if you want to `-m other.desktop` file, you must run opkrun with a .sh file, not a .fgl
 
 ## smenu load games directly
+- GOAL: try to load a rom into the binary without adding another icon into gmenu
 - setup a new asdf.desktop file to accept .svm files
     - gmenu shows two copies, and the correct one shows the rom select
     - smenu loads the game properly when selecting the .svm file
