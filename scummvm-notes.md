@@ -1,11 +1,3 @@
-# retroarch
-- `retroarch.sh scummvm whatever.scummvm` will load the game
-    - whatever.scummvm contents must be the short name of the game
-- `retroarch.sh scummvm` will load the UI directly
-- don't need to add the game to the scummvm ui before playing it
-    - though adding it beforehand may allow you to change scummvm-specific settings for it (untested)
-
-
 # standalone testing
 
 ## resizing the opk
@@ -51,3 +43,9 @@ we can loop through directories, calling --add --recursive, then for each time w
     - keymapper, you can set the scummvm menu to HOME button
     - instructions for .svm files
 
+# retroarch
+- `retroarch.sh scummvm whatever.scummvm` will load the game
+    - whatever.scummvm contents must be the short name of the game
+- `retroarch.sh scummvm` will load the UI directly
+- don't need to add the game to the scummvm ui before playing it
+    - though adding it beforehand may allow you to change scummvm-specific settings for it (untested)
