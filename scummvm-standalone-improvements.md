@@ -1,4 +1,4 @@
-**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator. See dev notes below for more details.
+**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator. See [dev notes](#dev-notes) below for more details.
 
 # .opk updates
 These changes are planned to go in citral's ScummVM port eventually. In the mean time, if you are comfortable with squashfs tools, you can do these changes yourself.
