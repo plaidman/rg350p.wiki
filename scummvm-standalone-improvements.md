@@ -43,7 +43,7 @@ romExts = .svm
     - .svm files will be automatically created for each of the games
 
 ### individual game .svm files
-- .svm files will be used to start the game directly, skipping the UI
+- .svm files can be used to start the game directly, skipping the UI
 - you may create your own .svm files for any game that's added to the UI
-- the .svm file is a text file that contains only the game's ID as it shows in the UI `Edit Game` menu
+- the .svm file is a text file that contains a GameID as it shows in the UI `Edit Game` menu
     - e.g. `SamMax.svm` contains only the text 'samnmax'
