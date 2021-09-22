@@ -51,19 +51,15 @@ romExts = .svm
     - e.g. `SamMax.svm` contains only the text 'samnmax'
 
 # dev notes
-- I tried to make it so this could be done without adding another icon into gmenu.
-    - distribute an unsquashed .opk file with a specific .sh file
-        - this is cumbersome for users (see xmame)
-    - target a misnamed .desktop file with opkrun
-        - it's impossible, opkrun only reads proper .desktop files
-    - Ultimately I decided this goal was not worth it.
-- I tried to make this work where the .svm files didn't need to have any contents, so they are easier to create, and closely follow RetroGameCorps instructions.
-    - I tried running the game by the .svm path:
-        - this method removes the game from the UI if it already exists, thus deleting any custom settings
-    - I tried enforcing GameID.svm filename (e.g. samnmax.svm), to run it by GameID:
-        - this method requires you to add it to the UI manually first (cumbersome)
-        - it also requires you to have a specific, perhaps undesired, game name show in simplemenu
-    - Smart-detection between these two options is very difficult to get right, and will probably not behave how 50% of people expect.
-    - I ended up deciding to build an automated way to add games and create properly formatted .svm files.
-        - this is a simple enough yet robust solution
-        - it also allows you to customize how the game shows in simplemenu by naming it whatever you feel makes sense
+I had a few other goals while creating these improvements.
+
+I tried to make it so this could be done without adding another icon into gmenu.
+- One option would be to distribute an unsquashed .opk file with a specific .sh file. This option is more cumbersome for users than distributing a .opk file (see xmame).
+- Another option I researched is to target a misnamed .desktop file with opkrun. Unfortunately this is impossible, since opkrun only reads proper .desktop files.
+- Ultimately I decided this goal was not worth it.
+
+I tried to make this work where the .svm files didn't need to have any contents, so they are easier to create, and closely follow RetroGameCorps instructions.
+- The first option I researched was running the game referencing the .svm's path. It turns out this option is destructive - it removes the game from the UI if it already exists, thus deleting any custom settings.
+- I also tried enforcing a specific filename (GameID.svm, e.g. samnmax.svm), to run it by GameID. This option wasn't ideal because it requires you to add the game to the UI manually first, and it also doesn't allow flexibility in simplemenu, since you must show the game as its GameID, and not the full name.
+- I tossed around the idea of building some smart detection between these two options, but it is very difficult to get right, and will probably not behave how 50% of people expect.
+- I ended up deciding to build an automated way to add games and create properly formatted .svm files. This is a very simple and robust solution that allows for name flexibility in simplemenu, quickly adding games to the UI for custom per-game settings, and foolproof execution of those games.
