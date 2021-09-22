@@ -1,4 +1,4 @@
-**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator. See `dev notes` below for more details.
+**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator. See dev notes below for more details.
 
 # .opk updates
 These changes are planned to go in citral's ScummVM port eventually. In the mean time, if you are comfortable with squashfs tools, you can do these changes yourself.
@@ -17,7 +17,7 @@ These changes are planned to go in citral's ScummVM port eventually. In the mean
 
 # other configurations and features
 
-### simplemenu section_group.ini
+### simplemenu section_groups/whatever.ini
 ```
 [SCUMMVM]
 execs = /path/to/apps/scummvm_whatever.opk
@@ -47,9 +47,9 @@ romExts = .svm
 ### individual game .svm files
 - .svm files can be used to start the game directly, skipping the UI
 - the .svm file is a text file that contains a GameID as it shows in the UI `Edit Game` menu
-    - e.g. `SamMax.svm` contains only the text 'samnmax'
+    - e.g. `SamMax.svm` contains only the text `samnmax`
     - note: the GameID may be different from the game's short name, this is different from retroarch's instructions
-    - the game must exist in the UI for this method to work, either manually or from the detect.svm file described above
+    - the game must exist in the UI for this method to work, either added manually or using the `detect.svm` method above
 
 # dev notes
 I had a few other goals while creating these improvements.
