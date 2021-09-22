@@ -1,6 +1,4 @@
-# standalone simplemenu and detection script
-
-## .opk updates
+# .opk updates
 
 ### startGame.gcw0.desktop
 - copy `default.gcw0.desktop` to `startGame.gcw0.desktop`
@@ -14,7 +12,7 @@
 ### scummvm.sh
 - copy the file from [here](https://github.com/plaidman/rg350p/blob/main/scummvm.sh)
 
-## other notes
+# other notes
 
 ### simplemenu section_group.ini
 ```
@@ -41,7 +39,7 @@ romExts = .svm
     - the games will be detected and added to the UI
     - .svm files will be automatically created for each of the games
 
-### game .svm files
+### individual game .svm files
 - .svm files will be used to start the game directly, skipping the UI
 - you may create your own .svm files for any game that's added to the UI
 - the .svm file is a text file that contains only the game's ID as it shows in the UI `Edit Game` menu
