@@ -1,4 +1,4 @@
-**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator.
+**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator. See `dev notes` below for more details.
 
 # .opk updates
 These changes are planned to go in citral's ScummVM port eventually. In the mean time, if you are comfortable with squashfs tools, you can do these changes yourself.
@@ -57,7 +57,6 @@ romExts = .svm
     - target a misnamed .desktop file with opkrun
         - it's impossible, opkrun only reads proper .desktop files
     - Ultimately I decided this goal was not worth it.
-
 - I tried to make this work where the .svm files didn't need to have any contents, so they are easier to create, and closely follow RetroGameCorps instructions.
     - I tried running the game by the .svm path:
         - this method removes the game from the UI if it already exists, thus deleting any custom settings
