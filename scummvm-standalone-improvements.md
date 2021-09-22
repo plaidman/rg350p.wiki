@@ -1,3 +1,5 @@
+**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator.
+
 # .opk updates
 These changes are planned to go in citral's ScummVM port eventually. In the mean time, if you are comfortable with squashfs tools, you can do these changes yourself.
 
@@ -47,3 +49,20 @@ romExts = .svm
 - you may create your own .svm files for any game that's added to the UI
 - the .svm file is a text file that contains a GameID as it shows in the UI `Edit Game` menu
     - e.g. `SamMax.svm` contains only the text 'samnmax'
+
+# dev notes
+- I tried to make it so this could be done without adding another icon into gmenu.
+    - distribute an unsquashed .opk file with a specific .sh file
+        - this is cumbersome for users (see xmame)
+    - target a misnamed .desktop file with opkrun
+        - it's impossible, opkrun only reads proper .desktop files
+    - Ultimately I decided this goal was not worth it.
+
+- I tried to make this work where the .svm files didn't need to have any contents, so they are easier to create, and closely follow RetroGameCorps instructions.
+    - I tried running the game by the .svm path:
+        - this method removes the game from the UI if it already exists, thus deleting any custom settings
+    - I tried enforcing GameID.svm filename (e.g. samnmax.svm), to run it by GameID:
+        - this method requires you to add it to the UI manually first (cumbersome)
+        - it also requires you to have a specific, perhaps undesired, game name show in simplemenu
+    - Smart-detection between these two options is very difficult to get right, and will probably not behave how 50% of people expect.
+    - I ended up deciding to build an automated way to add games and create properly formatted .svm files. I think this is a simple enough yet robust solution, and it also allows you to customize how the game shows in simplemenu by naming it whatever you feel makes sense.
