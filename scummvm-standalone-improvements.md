@@ -12,7 +12,7 @@
 - change `Name` value to `ScummVM UI`
 
 ### scummvm.sh
-- copy the file from here
+- copy the file from [here](https://github.com/plaidman/rg350p/blob/main/scummvm.sh)
 
 ## other notes
 
