@@ -23,7 +23,7 @@ romDirs = /path/to/roms/scummvm/
 romExts = .svm
 ```
 
-### detect.svm
+### game autodetection
 - place an empty text file `detect.svm` in the same folder as all your games, e.g.
 ```
 - roms/
@@ -34,7 +34,9 @@ romExts = .svm
         - Blade Runner/
             - (blade runner files)
 ```
-- in simplemenu or gmenu, select the detect.svm game
+- start the detect.svm file with ScummVM
+    - in simplemenu: it will show as `detect`
+    - in gmenu: use the non-ui icon and navigate to `detect.svm`
 - the loading screen will show for a few moments
     - if you have many large games, this will take longer
     - the games will be detected and added to the UI
