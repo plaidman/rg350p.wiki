@@ -1,4 +1,5 @@
 # .opk updates
+These changes are planned to go in citral's ScummVM port eventually. In the mean time, if you are comfortable with squashfs tools, you can do these changes yourself.
 
 ### startGame.gcw0.desktop
 - copy `default.gcw0.desktop` to `startGame.gcw0.desktop`
@@ -12,7 +13,7 @@
 ### scummvm.sh
 - copy the file from [here](https://github.com/plaidman/rg350p/blob/main/scummvm.sh)
 
-# other notes
+# other configurations and features
 
 ### simplemenu section_group.ini
 ```
