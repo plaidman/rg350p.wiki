@@ -29,7 +29,7 @@ romExts = .svm
 - roms/
     - scummvm/
         - detect.svm
-        - Sam & Max/
+        - Sam and Max/
             - (sam & max files)
         - Blade Runner/
             - (blade runner files)
