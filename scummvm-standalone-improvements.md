@@ -65,4 +65,6 @@ romExts = .svm
         - this method requires you to add it to the UI manually first (cumbersome)
         - it also requires you to have a specific, perhaps undesired, game name show in simplemenu
     - Smart-detection between these two options is very difficult to get right, and will probably not behave how 50% of people expect.
-    - I ended up deciding to build an automated way to add games and create properly formatted .svm files. I think this is a simple enough yet robust solution, and it also allows you to customize how the game shows in simplemenu by naming it whatever you feel makes sense.
+    - I ended up deciding to build an automated way to add games and create properly formatted .svm files.
+        - this is a simple enough yet robust solution
+        - it also allows you to customize how the game shows in simplemenu by naming it whatever you feel makes sense
