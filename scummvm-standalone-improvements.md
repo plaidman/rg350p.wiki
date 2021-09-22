@@ -46,6 +46,7 @@ romExts = .svm
 
 ### individual game .svm files
 - .svm files can be used to start the game directly, skipping the UI
+- it can be named anything, giving you flexibility to see whatever you want in simplemenu
 - the .svm file is a text file that contains a GameID as it shows in the UI `Edit Game` menu
     - e.g. `Sam & Max.svm` contains only the text `samnmax`
     - note: the GameID may be different from the game's short name, this is different from retroarch's instructions
