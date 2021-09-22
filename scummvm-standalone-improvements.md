@@ -31,7 +31,7 @@ romExts = .svm
 - roms/
     - scummvm/
         - detect.svm
-        - Sam and Max/
+        - Sam & Max/
             - (sam & max files)
         - Blade Runner/
             - (blade runner files)
@@ -47,7 +47,7 @@ romExts = .svm
 ### individual game .svm files
 - .svm files can be used to start the game directly, skipping the UI
 - the .svm file is a text file that contains a GameID as it shows in the UI `Edit Game` menu
-    - e.g. `SamMax.svm` contains only the text `samnmax`
+    - e.g. `Sam & Max.svm` contains only the text `samnmax`
     - note: the GameID may be different from the game's short name, this is different from retroarch's instructions
     - the game must exist in the UI for this method to work, either added manually or using the `detect.svm` method [above](#game-autodetection)
 
