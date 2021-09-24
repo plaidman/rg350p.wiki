@@ -5,21 +5,20 @@
 ### simplemenu section_groups/whatever.ini
 ```
 [SCUMMVM]
-execs = /path/to/apps/scummvm_whatever.opk
+execs = /path/to/apps/scummvm_gcw0_multi.opk
 romDirs = /path/to/roms/scummvm/
 romExts = .svm
 ```
 
 ### game autodetection
-- place an empty text file `detect.svm` in the same folder as all your games, e.g.
+- place an empty text file `detect.svm` in the same folder as all your games:
 ```
-- roms/
-    - scummvm/
-        - detect.svm
-        - Game One/
-            - (game one files)
-        - Another Game/
-            - (another game files)
+- roms/scummvm/
+    - detect.svm
+    - Game One/
+        - (game one files)
+    - Another Game/
+        - (another game files)
 ```
 - start the detect.svm file with ScummVM
     - in simplemenu: it will show as `detect`
@@ -28,17 +27,17 @@ romExts = .svm
     - if you have many large games, this will take longer
     - the games will be detected and added to the UI
     - .svm files will be automatically created for each of the games
-
-### individual game .svm files
 - .svm files can be used to start the game directly, skipping the UI
+
+### manually creating .svm files
+- the game must exist in the UI for this method to work, either added manually or using the `detect.svm` method [above](#game-autodetection)
 - it can be named anything, giving you flexibility to see whatever you want in simplemenu
 - the .svm file is a text file that contains a GameID as it shows in the UI `Edit Game` menu
     - e.g. `Sam & Max.svm` contains only the text `samnmax`
     - note: the GameID may be different from the game's short name, this is different from retroarch's instructions
-    - the game must exist in the UI for this method to work, either added manually or using the `detect.svm` method [above](#game-autodetection)
 
 # .opk updates
-These changes are planned to go in citral's ScummVM port eventually. In the mean time, if you are comfortable with squashfs tools, you can do these changes yourself.
+These changes are already in citral's standalone port. if you wish to use a different port, you can adapt these instructions to add these features.
 
 ### startGame.gcw0.desktop
 - copy `default.gcw0.desktop` to `startGame.gcw0.desktop`
@@ -51,6 +50,7 @@ These changes are planned to go in citral's ScummVM port eventually. In the mean
 
 ### scummvm.sh
 - copy the file from [here](https://github.com/plaidman/rg350p/blob/main/scummvm.sh)
+- run `chmod +x scummvm.sh`
 
 # dev notes
 I had a few other goals while creating these improvements.
