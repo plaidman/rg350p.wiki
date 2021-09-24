@@ -1,19 +1,4 @@
-**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator. See [dev notes](#dev-notes) below for more details.
-
-# .opk updates
-These changes are planned to go in citral's ScummVM port eventually. In the mean time, if you are comfortable with squashfs tools, you can do these changes yourself.
-
-### startGame.gcw0.desktop
-- copy `default.gcw0.desktop` to `startGame.gcw0.desktop`
-- change `Exec` value from `./scummvm` to `./scummvm.sh %f`
-    - everything else on that line should stay the same
-
-### startUI.gcw0.desktop
-- rename file from `default.gcw0.desktop` to `startUI.gcw0.desktop`
-- change `Name` value to `ScummVM UI`
-
-### scummvm.sh
-- copy the file from [here](https://github.com/plaidman/rg350p/blob/main/scummvm.sh)
+**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator. See [dev notes](#dev-notes) below for more details. These changes were built into [citral's scummvm standalone port](https://github.com/citral23/scummvm-odbeta/releases/latest) but you can find instructions to add them to a different port below.
 
 # other configurations and features
 
@@ -31,10 +16,10 @@ romExts = .svm
 - roms/
     - scummvm/
         - detect.svm
-        - Sam & Max/
-            - (sam & max files)
-        - Blade Runner/
-            - (blade runner files)
+        - Game One/
+            - (game one files)
+        - Another Game/
+            - (another game files)
 ```
 - start the detect.svm file with ScummVM
     - in simplemenu: it will show as `detect`
@@ -51,6 +36,21 @@ romExts = .svm
     - e.g. `Sam & Max.svm` contains only the text `samnmax`
     - note: the GameID may be different from the game's short name, this is different from retroarch's instructions
     - the game must exist in the UI for this method to work, either added manually or using the `detect.svm` method [above](#game-autodetection)
+
+# .opk updates
+These changes are planned to go in citral's ScummVM port eventually. In the mean time, if you are comfortable with squashfs tools, you can do these changes yourself.
+
+### startGame.gcw0.desktop
+- copy `default.gcw0.desktop` to `startGame.gcw0.desktop`
+- change `Exec` value from `./scummvm` to `./scummvm.sh %f`
+    - everything else on that line should stay the same
+
+### startUI.gcw0.desktop
+- rename file from `default.gcw0.desktop` to `startUI.gcw0.desktop`
+- change `Name` value to `ScummVM UI`
+
+### scummvm.sh
+- copy the file from [here](https://github.com/plaidman/rg350p/blob/main/scummvm.sh)
 
 # dev notes
 I had a few other goals while creating these improvements.
