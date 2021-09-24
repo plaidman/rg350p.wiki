@@ -29,7 +29,7 @@ romExts = .svm
 - the games' .svm files can be used to start the game directly, skipping the UI
 
 # manually creating .svm files
-- the game must exist in the UI for this method to work, either added manually or using the `detect.svm` method [above](#game-autodetection)
+- the game must exist in the UI for this method to work, either added manually or using the `detect.svm` method above
 - the file can can be named anything, giving you flexibility to see whatever you want in simplemenu
 - the file is basically just a text file that contains a GameID as it shows in the UI `Edit Game` menu
     - e.g. `Sam & Max.svm` contains only the text `samnmax`
