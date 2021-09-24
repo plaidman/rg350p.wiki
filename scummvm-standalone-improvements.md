@@ -1,4 +1,4 @@
-**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator. See [dev notes](#dev-notes) below for more details. These changes were built into [citral's scummvm standalone port](https://github.com/citral23/scummvm-odbeta/releases/latest) but you can find instructions to add them to a different port below.
+**PRIMARY GOAL**: to create an easy way to create .svm files and start them using the standalone ScummVM emulator. See [dev notes](#dev-notes) below for more details. These changes were built into [citral's scummvm standalone port](https://github.com/citral23/scummvm-odbeta/releases/latest) (use the `multi` version) but you can find instructions to add them to a different port below.
 
 # configuring simplemenu
 update your section_groups/whatever.ini to include this section:
