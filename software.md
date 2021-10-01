@@ -1,8 +1,8 @@
 |name|version|notes|
 |:---|:------|:----|
 |system files|-----|-----|
-|[rg350/p Base Image](https://github.com/retrogamehandheld/RG-350/wiki/Firmware-and-Software-Updates)|23-Oct-2019||
-|[rg350m Base Image](https://github.com/retrogamehandheld/rg350m/wiki/Firmware-and-software-updates)||use this with the 480p screen|
+|[rg350/p Base Image](https://github.com/retrogamehandheld/RG-350/wiki/Firmware-and-Software-Updates)|||
+|[rg350m Base Image](https://github.com/retrogamehandheld/rg350m/wiki/Firmware-and-software-updates)|07-Apr-2020|use this with the 480p screen|
 |[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|12-Sep-2021|gcw0-update|
 |retroarch|-----|-----|
 |[RetroArch](http://buildbot.libretro.com/nightly/dingux/mips32-odbeta/)|08-Sep-2021||
