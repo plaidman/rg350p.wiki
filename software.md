@@ -5,7 +5,7 @@
 |[rg350m Base Image](https://github.com/retrogamehandheld/rg350m/wiki/Firmware-and-software-updates)|07-Apr-2020|use this with the 480p screen|
 |[OpenDingux Beta](http://od.abstraction.se/opendingux/latest/)|26-Sep-2021|gcw0-update|
 |retroarch|-----|-----|
-|[RetroArch](http://buildbot.libretro.com/nightly/dingux/mips32-odbeta/)|08-Sep-2021||
+|[RetroArch](http://buildbot.libretro.com/nightly/dingux/mips32-odbeta/)|01-Oct-2021||
 |[Poly Unofficial Cores](https://github.com/Poligraf/opendingux_ra_cores_unofficial)|21-Jun-2021|all the .so files in beta folder|
 |standalone emulators|-----|-----|
 |[FBA with hugepages](https://github.com/citral23/fba-sdl/releases/latest)|0.1||
