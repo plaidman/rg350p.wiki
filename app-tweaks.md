@@ -80,7 +80,7 @@
   super mario 64 port
 </u></b></summary>
 
-- update `~/.sm64/sm64config.txt`
+- update `~/.sm64-port/sm64config.txt`
     - fullscreen true
     - key_a 312
     - key_b 42
