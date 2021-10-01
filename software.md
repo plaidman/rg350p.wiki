@@ -25,7 +25,7 @@
 |[OpenXCom](https://github.com/uncletrunks/OXCE-od/releases/latest)|20-Nov-2020||
 |native apps|-----|-----|
 |[Commander](https://github.com/od-contrib/commander/releases/latest)|02-Apr-2021||
-|[PyBackup](https://github.com/eduardofilo/RG350_py_backup/releases/latest)|1.4.4||
+|[PyBackup](https://github.com/eduardofilo/RG350_py_backup/releases/latest)|1.6||
 |simplemenu|-----|-----|
 |[SimpleMenu](https://github.com/fgl82/simplemenu/releases/latest)|10.3||
 |[Comic Book Theme 240p](https://github.com/retrogamecorps/ComicBook320x240)|||
