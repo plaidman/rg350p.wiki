@@ -25,7 +25,7 @@
     - it'll automatically reboot
     - first reboot may take a long time
 1) toggle usb mode to Ethernet -> ECM
-1) delete non-beta apps through ssh/sftp
+1) (optional) delete non-beta apps through ssh/sftp
     - everything from `/media/data/apps/`
     - delete `/media/data/local/share/xmame`
         - sudo password is `od`
