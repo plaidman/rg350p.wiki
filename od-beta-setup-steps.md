@@ -47,7 +47,7 @@
 **NOTE** These steps are very dependent on binary/.opk/.sh/.fgl locations and names. please double check and verify that everything matches or it will break. Some of the default locations may have version numbers removed.
 1) retroarch bin file -> `/media/data/local/bin`
     - `chmod 777 retroarch_rg350_odbeta`
-1) [.so wrapper script](https://github.com/plaidman/rg350p/blob/main/simplemenu/retroarch.sh) -> `/media/local/bin`
+1) [retroarch .so wrapper script](https://github.com/plaidman/rg350p/blob/main/simplemenu/retroarch.sh) -> `/media/local/bin`
     - `chmod 777 retroarch.sh`
 1) simplemenu .opk file -> `/media/data/apps`
 1) run the simplemenu app once to create default configs
