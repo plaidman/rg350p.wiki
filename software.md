@@ -10,7 +10,7 @@
 |standalone emulators|-----|-----|
 |[FBA with hugepages](https://github.com/citral23/fba-sdl/releases/latest)|0.1||
 |[PCSX4All JDG](https://github.com/jdgleaver/RG350_pcsx4all/releases/latest)|1.5|pcsx4all_rg350_odbeta.opk|
-|[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)||pcsx4all_gcw0.opk|
+|[PCSX4All blabla](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/pcsx4all_gcw0.opk)|???|pcsx4all_gcw0.opk|
 |[PocketSNES](https://github.com/citral23/PocketSNES/releases/latest)|0.2||
 |[Tac08](https://0xcafed00d.itch.io/tac08-rg350)|0.1.2||
 |[Fake-08](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/fake08_gcw0.opk)|02-Sep-2021||
@@ -18,7 +18,7 @@
 |[Mario 64 Port](https://retrogamecorps.com/2020/10/26/super-mario-64-port-for-rg350-devices/)|01-Sep-2021||
 |[Sonic Robo Blast 2](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/srb2_gcw0.opk)|21-Aug-2021||
 |[Streets of Rage Remake](https://drive.google.com/open?id=1cKkZOzmYBQoocJadpLo2i8eDItSNAwCU)|5.1||
-|[Heboris (tetris)](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/heboris_gcw0.opk)||test this on the 480 screen|
+|[Heboris (tetris)](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/heboris_gcw0.opk)|???|test this on the 480 screen|
 |game engines|-----|-----|
 |[ScummVM](https://github.com/citral23/scummvm-odbeta/releases/latest)|0.3||
 |[EasyRPG](https://gitlab.com/gameblabla/gameblabla-releases/-/blob/master/opk/gcw0/EasyRPG_gcw0_rg350.opk)|21-Aug-2021||
