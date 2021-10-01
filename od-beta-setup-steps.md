@@ -24,6 +24,8 @@
 1) run the `OS Update` app
     - it'll automatically reboot
     - first reboot may take a long time
+1) set time with the clock app
+1) set no-password mode in the password app
 1) toggle usb mode to Ethernet -> ECM
 1) (optional) delete non-beta apps through ssh/sftp
     - everything from `/media/data/apps/`
