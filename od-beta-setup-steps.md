@@ -40,7 +40,6 @@
 1) retroarch.opk -> `/media/data/apps/`
 1) .retroarch folder -> `/media/data/local/home/`
 1) polygraf .so files -> `/media/data/local/home/.retroarch/cores/`
-1) [scummvm_libretro.so](https://github.com/plaidman/rg350p/blob/main/scummvm_libretro.so.7z) -> `/media/data/local/home/.retroarch/cores/`
 1) see [app tweaks](https://github.com/plaidman/rg350p/wiki/app-tweaks#retroarch) page for further customization
 
 ## install simplemenu
