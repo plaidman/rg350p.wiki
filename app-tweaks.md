@@ -206,31 +206,10 @@
 
 <details>
 <summary><b><u>
-  mame 2003 and plus
-</u></b></summary>
-
-- tate mode right analog stick
----
-</details>
-
-<details>
-<summary><b><u>
   gambatte
 </u></b></summary>
 
 - gb colorization: auto
 - internal palette: gb - pocket
----
-</details>
-
-<details>
-<summary><b><u>
-  scummvm
-</u></b></summary>
-
-- [libretro docs](https://docs.libretro.com/library/scummvm/)
-    - requires a bios file
-    - some recommended initial main menu config
-    - some recommended setup per game
 ---
 </details>
