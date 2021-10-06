@@ -27,6 +27,9 @@
 1) set time with the clock app
 1) set no-password mode in the password app
 1) toggle usb mode to Ethernet -> ECM
+1) adjust minimum volume
+    - `sudo cp /etc/init.d/S90volume.sh /usr/local/etc/init.d/`
+    - add `/usr/bin/amixer set Headphones 10` to the Start case
 1) (optional) delete non-beta apps through ssh/sftp
     - everything from `/media/data/apps/`
     - delete `/media/data/local/share/xmame`
